@@ -2,6 +2,7 @@ Scribble is a comprehensive text rendering library designed to replace GameMaker
 
 Scribble features:
 - In-line Text Formatting
+- Sprite insertion
 - Text Wrapping (including CJK-compatible wrapping)
 - Animated Effects
 - Typewriter (both per-character and per-line)
@@ -9,11 +10,19 @@ Scribble features:
 - High Performance: Vertex Buffers & Caching
 - Glyph & Shader Customisation
 
+&nbsp;
 
+**In-line Text Formatting**
+
+One of the biggest problems with GameMaker's native `draw_text()` function is the clumsy and limited text formatting options. Draw state can only ever be applied to entire strings and splitting strings up to apply certain effects to specific parts is tedious and, more importantly, hard to do efficiently.
+
+Scribble offers flexible in-line formatting. Using a BBCode-like syntax for its in-line formatting, Scribble allows you to change colour, alignment, and font easily.
 
 &nbsp;
 
-### In-line Text Formatting
+**Sprite Insertion**
+
+A picture paints a thousand words - sometimes instead of using words to describe something in-game, using an in-line sprite does the job so much more efficiently. Scribble lets you insert sprites into the middle of strings with a single formatting tag. I've seen this used as a way to handle button prompts on console, for emojis, and to indicate resources e.g. for a strategy game.
 
 &nbsp;
 
