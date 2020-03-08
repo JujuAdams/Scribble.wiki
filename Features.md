@@ -34,7 +34,15 @@ Pages can be created two ways. Most people will want to let Scribble handle page
 
 &nbsp;
 
-**Typewriter a.k.a _Autotype_**
+**Typewriter & Script Execution**
+
+A common use case for Scribble, though by no means its only use, is to draw dialogue text. It's very common, especially in retro-styled games, to reveal text slowly to the user, often character-by-character. This has a lot of names but it's usually known as a "typewriter effect".
+
+Setting up a typewriter effect is simple - Precache the string you're using with a single call to [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw), then call [`scribble_autotype_fade_in()`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_fade_in) once. Now every frame that you draw the string using [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw) it'll slowly reveal the text.
+
+Sometimes you'll want to execute code, such as triggering a screenshake or changing a character's portrait, in the middle of revealing text. [`scribble_autotype_add_event()`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_add_event) lets you define your own custom event which you can insert anywhere in a string. When Scribble reaches that point as it reveals text, it'll execute the script. This is an extremely powerful feature!
+
+Scribble's typewriter system can also display text line-by-line instead of character-by-character. Use `SCRIBBLE_AUTOTYPE_PER_LINE` as the method instead of `SCRIBBLE_AUTOTYPE_PER_CHARACTER` and Scribble will take care of it, including executing events (in-line scripts) at the right time.
 
 &nbsp;
 
