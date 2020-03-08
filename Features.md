@@ -9,7 +9,15 @@ Scribble features:
 - High Performance: Vertex Buffers & Caching
 - Glyph & Shader Customisation
 
-All this in a compact, flexible library that's supported cross-platform. Read on for more information.
+Scribble has been tested on the following platforms:
+- Windows
+- MacOS
+- Ubuntu Linux
+- Nintendo Switch
+- PlayStation 4
+- Xbox One
+- iOS
+- Android
 
 &nbsp;
 
