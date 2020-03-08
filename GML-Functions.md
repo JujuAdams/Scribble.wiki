@@ -26,12 +26,12 @@ All function information can also be found in the Scribble source code.
 
 *Auto Typewriter* a.k.a *Autotype*
 
-- [`scribble_autotype_fade_in()`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_fade_in)
-- [`scribble_autotype_fade_out()`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_fade_out)
-- [`scribble_autotype_skip()`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_skip)
-- [`scribble_autotype_get()`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_get)
-- [`scribble_autotype_set_sound()`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_set_sound)
-- [`scribble_autotype_add_event()`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_add_event)
+- [`scribble_autotype_fade_in(element, method, speed, smoothness)`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_fade_in)
+- [`scribble_autotype_fade_out(element, method, speed, smoothness)`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_fade_out)
+- [`scribble_autotype_skip(element)`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_skip)
+- [`scribble_autotype_get(element)`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_get)
+- [`scribble_autotype_set_sound(element, soundArray, overlap)`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_set_sound)
+- [`scribble_autotype_add_event(name, script)`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_add_event)
 
 *Pages*
 
