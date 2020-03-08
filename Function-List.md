@@ -37,3 +37,13 @@
 - [`scribble_page_get()`](https://github.com/JujuAdams/scribble/wiki/scribble_page_get)
 - [`scribble_page_count()`](https://github.com/JujuAdams/scribble/wiki/scribble_page_count)
 - [`scribble_page_on_last()`](https://github.com/JujuAdams/scribble/wiki/scribble_page_on_last)
+
+*Advanced Things For Serious People*
+
+- [`scribble_draw_get_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_get_state)
+- [`scribble_draw_set_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state)
+- [`scribble_draw_set_cache_group()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_cache_group)
+- [`scribble_cache_group_flush()`](https://github.com/JujuAdams/scribble/wiki/scribble_cache_group_flush)
+- [`scribble_set_glyph_property()`](https://github.com/JujuAdams/scribble/wiki/scribble_set_glyph_property)
+- [`scribble_get_glyph_property()`](https://github.com/JujuAdams/scribble/wiki/scribble_get_glyph_property)
+- [`scribble_add_shader_effect()`](https://github.com/JujuAdams/scribble/wiki/scribble_add_shader_effect)
