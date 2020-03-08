@@ -2,8 +2,6 @@ Scribble is built and maintained by [@jujuadams](https://twitter.com/jujuadams) 
 
 ...but many people have contributed to Scribble's development. They've reported bugs, provided feedback, and suggested features. Juju would like to thank glitchroy, Mark Turner, DragoniteSpam, sp202, Rob van Saaze, soVes, and @stoozey_ for their support.
 
-Contributions and suggestions from new users are always welcome. Scribble wouldn't be the same without your input! Make a suggestion on the repo's [Issues page](https://github.com/JujuAdams/scribble/issues) or send [@jujuadams](https://twitter.com/jujuadams) a tweet if you'd like to chat.
-
 -----
 
 If you'd like to report a bug please use the repo's [Issues page](https://github.com/JujuAdams/scribble/issues). Scribble is constantly being maintained and upgraded; bugs are usually addressed within a few days of being reported.
