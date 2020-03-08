@@ -10,7 +10,9 @@
 - [`scribble_add_spritefont()`](https://github.com/JujuAdams/scribble/wiki/scribble_add_spritefont)
 - [`scribble_add_color()`](https://github.com/JujuAdams/scribble/wiki/scribble_add_color)
 
-*Drawing Options a.k.a. "Draw State"*
+*Drawing Options* a.k.a. *"Draw State"*
+
+N.B. These functions will be deprecated in 6.x.x
 
 - [`scribble_draw_set_box_align()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_box_align)
 - [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap)
