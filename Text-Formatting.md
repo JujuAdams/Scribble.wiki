@@ -1,4 +1,5 @@
-```[]                                  Reset formatting to defaults
+```
+[]                                  Reset formatting to defaults
 [/page]                             Page break
 [<name of colour>]                  Set colour
 [#<hex code>]                       Set colour via a hexcode, using the industry standard 24-bit RGB format (#RRGGBB)
