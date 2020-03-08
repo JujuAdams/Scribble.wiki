@@ -1,5 +1,3 @@
-[Home](https://github.com/JujuAdams/scribble/wiki/)
-
 [Features](https://github.com/JujuAdams/scribble/wiki/Features)
 
 [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up)
