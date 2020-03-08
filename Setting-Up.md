@@ -1,10 +1,10 @@
-**How do I import Scribble into my game?**
+### How do I import Scribble into my game?
 
-GameMaker Studio 2.2.3 allows you to import assets, including scripts and shaders, directly into your project via the "Local Package" system. From the [Releases](https://github.com/JujuAdams/scribble/releases) tab for this repo, download the .yymp file for the latest version. In the GMS2 IDE, load up your project and click on "Tools" on the main window toolbar. Select "Import Local Package" from the drop-down menu then import all scripts and shaders from the Scribble package.
+GameMaker Studio 2 allows you to import assets, including scripts and shaders, directly into your project via the "Local Package" system. From the [Releases](https://github.com/JujuAdams/scribble/releases) tab for this repo, download the .yymp file for the latest version. In the GMS2 IDE, load up your project and click on "Tools" on the main window toolbar. Select "Import Local Package" from the drop-down menu then import all scripts and shaders from the Scribble package.
 
 &nbsp;
 
-**How do I set up Scribble?**
+### How do I set up Scribble using GML?
 
 Scribble is made from 15 mandatory scripts and a shader. There are 17 extra scripts that unlock more advanced functionality, though they're not needed for basic use. The ["Lite" version](https://github.com/JujuAdams/scribble/tree/lite)() skips out the optional scripts which handle automatic typewriter effects, events, and various nuts-and-bolts options that are useful but not essential.
 
@@ -43,7 +43,7 @@ If you don't want to type out all the font names one by one, you can set `scribb
 
 &nbsp;
 
-**How do I use spritefonts?**
+### How do I use spritefonts?
 
 Spritefonts work similarly to standard fonts and they are interchangeable when drawing text. They do, however, have some key differences during setup:
 
