@@ -1,4 +1,4 @@
-Scribble is built and maintained by one person, [@jujuadams](https://twitter.com/jujuadams), who has a long history of fiddling with text engines.
+Scribble is built and maintained by one person, [@jujuadams](https://twitter.com/jujuadams), who has a long history of fiddling with text engines. Juju's worked on a lot of [commercial GameMaker games](http://www.jujuadams.com/).
 
 ...but many people have contributed to Scribble's development by reporting bugs, providing feedback, and suggesting features. Juju would like to thank glitchroy, Mark Turner, DragoniteSpam, sp202, Rob van Saaze, soVes, and @stoozey_ for their support.
 
