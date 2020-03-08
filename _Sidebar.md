@@ -6,6 +6,6 @@
 
 [Text Formatting](https://github.com/JujuAdams/scribble/wiki/Text-Formatting)
 
-[Functions](https://github.com/JujuAdams/scribble/wiki/Functions)
+[Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions)
 
 [Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros)
