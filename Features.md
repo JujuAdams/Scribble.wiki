@@ -1,4 +1,4 @@
-Scribble is a comprehensive text rendering library designed to replace GameMaker's native [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/). Scribble improves upon GameMaker's text rendering and has a lot of very useful features:
+Scribble is a comprehensive text rendering library designed to replace GameMaker's native [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/). Scribble is leaps and bounds ahead of GameMaker's text renderer in many ways:
 - In-line Text Formatting & Sprite Insertion
 - Text Wrapping & Pages (including CJK-compatible wrapping)
 - Typewriter & Script Execution (per-character and per-line)
