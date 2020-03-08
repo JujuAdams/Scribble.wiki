@@ -1,8 +1,11 @@
 Scribble is a comprehensive text rendering library designed to replace GameMaker's native [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/). Scribble is leaps and bounds ahead of GameMaker's text renderer in many ways:
-- In-line Text Formatting & Sprite Insertion
-- Text Wrapping & Pages (including CJK-compatible wrapping)
-- Typewriter & Script Execution (per-character and per-line)
-- High Performance: Vertex Buffers & Caching
+- In-line Text Formatting
+- In-line Sprite Insertion
+- Text Wrapping (including CJK-compatible wrapping)
+- Pages
+- Typewriter (per-character and per-line)
+- In-line Script Execution
+- High Performance Cached Vertex Buffers
 
 Scribble is supported for all GameMaker export modules, including consoles, with the exception that **HTML5 is not supported** due to [bugs in GameMaker's JavaScript runner](https://github.com/JujuAdams/scribble/issues/18).
 
@@ -46,7 +49,7 @@ Scribble's typewriter system can also display text line-by-line instead of chara
 
 &nbsp;
 
-**High Performance: Vertex Buffers & Caching**
+**High Performance Cached Vertex Buffers**
 
 People have spent a lot of time making text renders for GameMaker, Scribble is hardly the first custom system. But all previous systems have a substantial weakness - because they rely on GameMaker's internal text drawing functions, they all end up being slow or limited (or both!). A lot of them perform lots of string manipulation per frame and this is awful for performance.
 
