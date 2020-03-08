@@ -11,7 +11,9 @@ There are a multitude of very useful features available:
 
 Scribble supports all GameMaker export modules, including consoles, with the exception that **HTML5 is not supported** due to [bugs in GameMaker's JavaScript runner](https://github.com/JujuAdams/scribble/issues/18).
 
-Scroll down to read more about each feature. If you'd like to play around with Scribble's features, a [third-party demo tool](https://dragonite.itch.io/scribble-text-preview-tool) can be downloaded from itch.io.
+Scroll down to read more about each feature.
+
+If you'd like to play around with Scribble's features, a [third-party demo tool](https://dragonite.itch.io/scribble-text-preview-tool) can be downloaded from itch.io.
 
 &nbsp;
 
