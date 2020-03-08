@@ -26,19 +26,19 @@ A picture paints a thousand words - sometimes instead of using words to describe
 
 &nbsp;
 
-** Text Wrapping **
+**Text Wrapping**
 
 &nbsp;
 
-** Animated Effects **
+**Animated Effects**
 
 &nbsp;
 
-** Typewriter a.k.a _Autotype_ **
+**Typewriter a.k.a _Autotype_**
 
 &nbsp;
 
-** Pages **
+**Pages**
 
 A lot of the time when dealing with text-heavy games you end up spending your time doing things that the game should be doing for you. Scribble, like many text renders, supports text wrapping to avoid having to manually insert [line breaks](https://en.wikipedia.org/wiki/Line_wrap_and_word_wrap), but Scribble also features automatic page breaks as well.
 
@@ -48,8 +48,8 @@ Pages can be created two ways. Most people will want to let Scribble handle page
 
 &nbsp;
 
-### High Performance: Vertex Buffers & Caching
+**High Performance: Vertex Buffers & Caching**
 
 &nbsp;
 
-### Glyph & Shader Customisation
+**Glyph & Shader Customisation**
