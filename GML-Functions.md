@@ -22,7 +22,7 @@ All function information can also be found in the Scribble source code.
 - [`scribble_draw_set_blend(colour, alpha)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_blend)
 - [`scribble_draw_set_animation(...)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_animation)
 - [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset)
-- [`scribble_draw_set_fade(...)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_fade) **(candidate for deprecation)**
+- [`scribble_draw_set_fade(fadeIn, position, method, smoothness)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_fade) **(candidate for deprecation)**
 
 *Auto Typewriter* a.k.a *Autotype*
 
