@@ -1,4 +1,5 @@
 **This wiki is currently being populated, please excuse any missing information.**
+&nbsp;All function information can be found in the Scribble source code.
 
 - [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
 - [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
