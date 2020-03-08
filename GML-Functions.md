@@ -16,15 +16,15 @@ All function information can also be found in the Scribble source code.
 
 *Drawing Options* a.k.a. *"Draw State"*
 
-\* Please note that `scribble_draw_set_wrap()` has caching special behaviour.
-
 - [`scribble_draw_set_box_align()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_box_align)
-- [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap)\*
+- [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap)
 - [`scribble_draw_set_transform()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_transform)
 - [`scribble_draw_set_blend()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_blend)
-- [`scribble_draw_set_fade()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_fade)
+- [`scribble_draw_set_fade()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_fade) **\***
 - [`scribble_draw_set_animation()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_animation)
 - [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset)
+
+**\*** Candidate for deprecation
 
 *Auto Typewriter* a.k.a *Autotype*
 
