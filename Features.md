@@ -1,6 +1,5 @@
 Scribble is a comprehensive text rendering library designed to replace GameMaker's native [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/). Scribble improves upon GameMaker's text rendering and has a lot of very useful features:
-- In-line Text Formatting
-- Sprite insertion
+- In-line Text Formatting & Sprite Insertion
 - Text Wrapping & Pages (including CJK-compatible wrapping)
 - Animated Effects
 - Typewriter (both per-character and per-line)
@@ -11,17 +10,13 @@ Scroll down to read more about each feature.
 
 &nbsp;
 
-**In-line Text Formatting**
+**In-line Text Formatting & Sprite Insertion**
 
 One of the biggest problems with GameMaker's native `draw_text()` function is the clumsy and limited text formatting options. Draw state can only ever be applied to entire strings and splitting strings up to apply certain effects to specific parts is tedious and, more importantly, hard to do efficiently.
 
-Scribble offers flexible in-line formatting. Using a BBCode-like syntax for its in-line formatting, Scribble allows you to change colour, alignment, and font easily. Scribble also has selection of GameMaker-like draw state functions as well that affect the entire textbox.
+Scribble offers flexible in-line formatting. Using a BBCode-like syntax for its in-line formatting, Scribble allows you to change colour, alignment, and font easily. In addition to in-line formatting, Scribble also has selection of GameMaker-like [drawing options](https://github.com/JujuAdams/scribble/wiki/Drawing-Options) that affect the entire textbox.
 
-&nbsp;
-
-**Sprite Insertion**
-
-A picture paints a thousand words - sometimes instead of using words to describe something in-game, using an in-line sprite does the job so much more efficiently. Scribble lets you insert sprites into the middle of strings with a single formatting tag: you just type the name of the sprite enclosed with brackets e.g. `[sprCoin]`. The relevant sprite will be drawn right there in the text and even animates automatically. I've seen this used as a way to handle button prompts on console, for emojis, and to indicate resources e.g. for a strategy game.
+Sometimes instead of using words to describe something using an in-line sprite does the job much more clearly. Scribble lets you insert sprites into the middle of strings with a single formatting tag: you just type the name of the sprite enclosed with brackets e.g. `[sprCoin]`. The relevant sprite will be drawn right there in the text and even animates automatically. I've seen this used as a way to handle button prompts on console, for emojis, and to indicate resources e.g. for a strategy game.
 
 &nbsp;
 
