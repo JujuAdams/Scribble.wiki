@@ -9,8 +9,8 @@ Scribble features:
 - High Performance: Vertex Buffers & Caching
 - Glyph & Shader Customisation
 
-Scribble has been tested on the following platforms:
-- Windows
+Scribble has been tested on the following export targets:
+- Windows 10
 - MacOS
 - Ubuntu Linux
 - Nintendo Switch
