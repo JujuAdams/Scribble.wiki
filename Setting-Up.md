@@ -1,6 +1,6 @@
 **I don't like reading!**
 
-Don't worry! Community contributor [DragoniteSpam](https://twitter.com/DragoniteSpam) has made two videos on Scribble. These are for a slightly earlier version but they're still very helpful for people who're just getting started:
+Don't worry, community contributor [DragoniteSpam](https://twitter.com/DragoniteSpam) has made two videos on Scribble! These are for a slightly earlier version but they're still very helpful for people who're just getting started:
 
 [1. Setup and the Basics](https://www.youtube.com/watch?v=Y4AXyhuHABU)
 
