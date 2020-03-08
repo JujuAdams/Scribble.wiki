@@ -10,4 +10,4 @@
 
 [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions)
 
-[Config (macros)](https://github.com/JujuAdams/scribble/wiki/Config-Macros)
+[Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros)
