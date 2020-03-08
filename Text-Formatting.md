@@ -1,3 +1,5 @@
+If you'd like to play around with Scribble's text formatting, a [third-party demo tool](https://dragonite.itch.io/scribble-text-preview-tool) can be downloaded from itch.io.
+
 ```
 []                                  Reset formatting to defaults
 [/page]                             Page break
