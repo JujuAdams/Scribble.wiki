@@ -35,17 +35,17 @@ All function information can also be found in the Scribble source code.
 
 *Pages*
 
-- [`scribble_page_set()`](https://github.com/JujuAdams/scribble/wiki/scribble_page_set)
-- [`scribble_page_get()`](https://github.com/JujuAdams/scribble/wiki/scribble_page_get)
-- [`scribble_page_count()`](https://github.com/JujuAdams/scribble/wiki/scribble_page_count)
-- [`scribble_page_on_last()`](https://github.com/JujuAdams/scribble/wiki/scribble_page_on_last)
+- [`scribble_page_set(element, page)`](https://github.com/JujuAdams/scribble/wiki/scribble_page_set)
+- [`scribble_page_get(element)`](https://github.com/JujuAdams/scribble/wiki/scribble_page_get)
+- [`scribble_page_count(element)`](https://github.com/JujuAdams/scribble/wiki/scribble_page_count)
+- [`scribble_page_on_last(element)`](https://github.com/JujuAdams/scribble/wiki/scribble_page_on_last)
 
 *Advanced Things For Serious People*
 
 - [`scribble_draw_get_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_get_state)
-- [`scribble_draw_set_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state)
-- [`scribble_draw_set_cache_group()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_cache_group)
-- [`scribble_cache_group_flush()`](https://github.com/JujuAdams/scribble/wiki/scribble_cache_group_flush)
-- [`scribble_set_glyph_property()`](https://github.com/JujuAdams/scribble/wiki/scribble_set_glyph_property)
-- [`scribble_get_glyph_property()`](https://github.com/JujuAdams/scribble/wiki/scribble_get_glyph_property)
-- [`scribble_add_shader_effect()`](https://github.com/JujuAdams/scribble/wiki/scribble_add_shader_effect)
+- [`scribble_draw_set_state(stateArray)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state)
+- [`scribble_draw_set_cache_group(cacheGroup, allowDraw, freeze)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_cache_group)
+- [`scribble_cache_group_flush(cacheGroup)`](https://github.com/JujuAdams/scribble/wiki/scribble_cache_group_flush)
+- [`scribble_set_glyph_property(fontName, character, property, value, [relative])`](https://github.com/JujuAdams/scribble/wiki/scribble_set_glyph_property)
+- [`scribble_get_glyph_property(fontName, character, property)`](https://github.com/JujuAdams/scribble/wiki/scribble_get_glyph_property)
+- [`scribble_add_shader_effect(name, index)`](https://github.com/JujuAdams/scribble/wiki/scribble_add_shader_effect)
