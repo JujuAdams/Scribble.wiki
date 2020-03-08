@@ -4,8 +4,8 @@ All function information can also be found in the Scribble source code.
 
 - [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
 - [`scribble_draw(x, y, content)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
-- [`scribble_get_bbox(content, x, y, [leftMargin], [topMargin], [rightMargin], [bottomMargin])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_bbox)
-- [`scribble_get_quad(content, x, y, [leftMargin], [topMargin], [rightMargin], [bottomMargin])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_quad)
+- [`scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_bbox)
+- [`scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_quad)
 
 *Initialisation*
 
