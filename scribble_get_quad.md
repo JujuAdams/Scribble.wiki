@@ -10,4 +10,5 @@ Returns: an 8-element array containing the positions of each corner of the text 
 @param [rightMargin]       The additional space to add to the right-hand side of the box. Positive values create more space. Defaults to 0
 @param [bottomMargin]      The additional space to add to the bottom of the box. Positive values create more space. Defaults to 0
 
-All optional arguments accept <undefined> to indicate that the default value should be used.```
+All optional arguments accept <undefined> to indicate that the default value should be used.
+```
