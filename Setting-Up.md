@@ -1,3 +1,13 @@
+**I don't like reading!**
+
+Don't worry! Community contributor [DragoniteSpam](https://twitter.com/DragoniteSpam) has made two videos on Scribble. These are for a slightly earlier version but they're still very helpful for people who're just getting started:
+
+[1. Setup and the Basics](https://www.youtube.com/watch?v=Y4AXyhuHABU)
+
+[2. Advanced Features](https://www.youtube.com/watch?v=TDxlwFQo2F4)
+
+&nbsp;
+
 **How do I import Scribble into my game?**
 
 GameMaker Studio 2 allows you to import assets, including scripts and shaders, directly into your project via the "Local Package" system. From the [Releases](https://github.com/JujuAdams/scribble/releases) tab for this repo, download the .yymp file for the latest version. In the GMS2 IDE, load up your project and click on "Tools" on the main window toolbar. Select "Import Local Package" from the drop-down menu then import all scripts and shaders from the Scribble package.
