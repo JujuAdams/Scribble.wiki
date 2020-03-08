@@ -20,9 +20,9 @@ All function information can also be found in the Scribble source code.
 - [`scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap)
 - [`scribble_draw_set_transform(xscale, yscale, angle)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_transform)
 - [`scribble_draw_set_blend(colour, alpha)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_blend)
-- [`scribble_draw_set_fade()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_fade) **(candidate for deprecation)**
 - [`scribble_draw_set_animation(...)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_animation)
 - [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset)
+- [`scribble_draw_set_fade()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_fade) **(candidate for deprecation)**
 
 *Auto Typewriter* a.k.a *Autotype*
 
