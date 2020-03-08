@@ -18,6 +18,8 @@ Scribble offers flexible in-line formatting. Using a BBCode-like syntax for its 
 
 Sometimes instead of using words to describe something using an in-line sprite does the job much more clearly. Scribble lets you insert sprites into the middle of strings with a single formatting tag: you just type the name of the sprite enclosed with brackets e.g. `[sprCoin]`. The relevant sprite will be drawn right there in the text and even animates automatically. I've seen this used as a way to handle button prompts on console, for emojis, and to indicate resources e.g. for a strategy game.
 
+You can read more about [text formatting here](https://github.com/JujuAdams/scribble/wiki/Text-Formatting).
+
 &nbsp;
 
 **Text Wrapping & Pages**
