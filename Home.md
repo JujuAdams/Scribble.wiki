@@ -8,7 +8,7 @@ Contributions and suggestions are always welcome; many of Scribble's features ha
 
 | Features             | Setting Up           | GML Functions        |
 |----------------------|----------------------|----------------------|
-| Synopsis of Scribble's features | Basic setup guide for new users | Every function in Scribble and how to use them in common situations |
+| Synopsis of Scribble's features | Basic setup guide for new users | Every Scribble function and how to use them in common situations |
 | [Features](https://github.com/JujuAdams/scribble/wiki/Features) | [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up) | [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions) |
 
 &nbsp;
