@@ -4,9 +4,11 @@
 
 [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up)
 
-[scribble_draw()](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
+[Text Formatting](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
 
 ------
+
+[scribble_draw()](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
 
 [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions)
 
