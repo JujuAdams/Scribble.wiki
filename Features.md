@@ -6,7 +6,6 @@ Scribble is a comprehensive text rendering library designed to replace GameMaker
 - Typewriter (both per-character and per-line)
 - Pages
 - High Performance: Vertex Buffers & Caching
-- Glyph & Shader Customisation
 
 Scroll down to read more about each feature.
 
@@ -50,6 +49,4 @@ Pages can be created two ways. Most people will want to let Scribble handle page
 
 **High Performance: Vertex Buffers & Caching**
 
-&nbsp;
-
-**Glyph & Shader Customisation**
+At its core, Scribble uses cached vertex buffers to render text for high performance across all platforms.
