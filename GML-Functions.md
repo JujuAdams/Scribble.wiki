@@ -2,8 +2,6 @@
 
 All function information can also be found in the Scribble source code.
 
-&nbsp;
-
 - [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
 - [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
 - [`scribble_get_bbox()`](https://github.com/JujuAdams/scribble/wiki/scribble_get_bbox)
