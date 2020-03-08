@@ -2,13 +2,13 @@
 
 -----
 
+[About & Support](https://github.com/JujuAdams/scribble/wiki/About-&-Support)
+
 [Features](https://github.com/JujuAdams/scribble/wiki/Features)
 
 [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up)
 
 [Text Formatting](https://github.com/JujuAdams/scribble/wiki/Text-Formatting)
-
-[About & Support](https://github.com/JujuAdams/scribble/wiki/About-&-Support)
 
 ------
 
