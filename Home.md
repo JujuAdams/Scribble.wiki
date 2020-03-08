@@ -11,8 +11,6 @@ Contributions and suggestions are always welcome; many of Scribble's features ha
 | Comprehensive list of Scribble's features | Basic setup guide for new users | Every function in Scribble and how to use them in common situations |
 | [Features](https://github.com/JujuAdams/scribble/wiki/Features) | [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up) | [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions) |
 
-Users familiar with previous versions of Scribble may like to read [what's new in 5.x.x](https://github.com/JujuAdams/scribble/wiki/New-in-5.x.x).
-
 &nbsp;
 
 **This wiki is currently being populated, please excuse any missing information.**
