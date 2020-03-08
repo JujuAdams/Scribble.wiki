@@ -1,1 +1,1 @@
-Scribble v5.4.3 | [@jujuadams](https://twitter.com/jujuadams)
+Scribble 5.4.3 | [@jujuadams](https://twitter.com/jujuadams)
