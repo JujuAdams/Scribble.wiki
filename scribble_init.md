@@ -15,4 +15,5 @@ This script achieves the following things:
 5) Creates a vertex format
 6) Cache uniform indexes for the shd_scribble shader
 7) Build a lookup table for decoding hexcode colours in scribble_draw()
-8) Automatically scans Included Files for fonts (if enabled)```
+8) Automatically scans Included Files for fonts (if enabled)
+```
