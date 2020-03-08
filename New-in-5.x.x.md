@@ -1,6 +1,6 @@
 Scribble 5.x.x contains some big changes compared to previous versions. The goal with Scribble 5 was to bring the library closer to how GameMaker's native `draw_text()` is used, but without compromising on the efficiency of the library or the range of effects possible.
 
-`scribble_draw` is now substantially simpler compared to `scribble_create()` found in previous versions of the library. All customisation for Scribble is now done through draw state functions, very much like GameMaker's native draw state. For example, `scribble_draw_set_transform()` allows you to rotate and scale your text for zero extra cost, and `scribble_draw_set_blend()` controls the global colour/alpha blending of drawn text elements. This makes code substantially easier to read and should feel familiar to any GM dev.
+`scribble_draw()` is now substantially easier to use compared to `scribble_create()` found in previous versions of the library. All customisation for Scribble is now done through draw state functions, very much like GameMaker's native draw state. For example, `scribble_draw_set_transform()` allows you to rotate and scale your text for zero extra cost, and `scribble_draw_set_blend()` controls the global colour/alpha blending of drawn text elements. This makes code substantially easier to read and should feel familiar to any GM dev.
 
 ```gml
 /// Draw Event
