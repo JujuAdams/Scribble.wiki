@@ -4,6 +4,8 @@ Scribble is a comprehensive text rendering library designed to replace GameMaker
 - Typewriter & Script Execution (per-character and per-line)
 - High Performance: Vertex Buffers & Caching
 
+Scribble is supported for all GameMaker export modules, including consoles, with the exception that **HTML5 is not supported** due to [bugs in GameMaker's JavaScript runner](https://github.com/JujuAdams/scribble/issues/18).
+
 Scroll down to read more about each feature.
 
 &nbsp;
