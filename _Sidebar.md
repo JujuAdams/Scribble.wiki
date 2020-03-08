@@ -4,6 +4,8 @@
 
 [Text Formatting](https://github.com/JujuAdams/scribble/wiki/Text-Formatting)
 
+[Support](https://github.com/JujuAdams/scribble/wiki/Support)
+
 ------
 
 [scribble_draw()](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
