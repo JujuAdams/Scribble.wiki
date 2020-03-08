@@ -1,4 +1,23 @@
-Vertex buffer-based text engine. Faster and more comprehensive than GameMaker's native rendering. Shader-based processing allows for efficient and flexible dynamic effects without lots of expensive CPU-side draw_text() calls.
+Scribble is a comprehensive text rendering library designed to replace GameMaker's native [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/).
+
+Scribble boasts:
+- In-line Text Formatting
+- Text Wrapping (including CJK-compatible wrapping)
+- Animated Effects
+- Typewriter (both per-character and per-line)
+- Pages
+- High Performance: Vertex Buffers & Caching
+- Glyph & Shader Customisation
+
+### In-line Text Formatting
+
+&nbsp;
+
+### Text Wrapping
+
+&nbsp;
+
+### Animated Effects
 
 &nbsp;
 
@@ -18,12 +37,8 @@ Pages can be created two ways. Most people will want to let Scribble handle page
 
 &nbsp;
 
-### Caching
+### High Performance: Vertex Buffers & Caching
 
 &nbsp;
 
-### Glyph Parameter Editing
-
-&nbsp;
-
-### Shader Customisation
+### Glyph & Shader Customisation
