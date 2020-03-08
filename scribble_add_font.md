@@ -6,4 +6,5 @@ Adds a normal font for use with Scribble.
                   If not specified, Scribble will look in the root of the font directory.
 Scribble requires all standard fonts to have their .yy file added as an included file
 This means every time you modify a font you also need to update the included .yy file
-(Including .yy files isn't necessary for spritefonts)```
+(Including .yy files isn't necessary for spritefonts)
+```
