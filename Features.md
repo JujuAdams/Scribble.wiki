@@ -48,4 +48,6 @@ Scribble's typewriter system can also display text line-by-line instead of chara
 
 **High Performance: Vertex Buffers & Caching**
 
+People have spent a lot of time making text renders for GameMaker, Scribble is hardly the first custom system. But all previous systems have a substantial weakness - because they rely on GameMaker's internal text drawing functions, they all end up being slow or limited (or both!). A lot of them perform lots of string manipulation per frame and this is awful for performance.
+
 At its core, Scribble uses cached vertex buffers to render text for high performance across all platforms.
