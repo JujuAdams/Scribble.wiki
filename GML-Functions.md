@@ -1,7 +1,5 @@
 **This wiki is currently being populated, please excuse any missing information.**
 
-All function information can also be found in the Scribble source code.
-
 &nbsp;
 
 ### Core Scripts
