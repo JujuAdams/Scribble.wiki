@@ -1,7 +1,5 @@
 <h1 align="center">The Scribble Wiki</h1>
 
-#@jujuadams#
-
 Thanks for checking out Scribble!
 
 Scribble is a text renderer for GameMaker Studio 2 using modern techniques, focusing on performance without sacrificing dynamic animated effects. This wiki will help you understand Scribble's features and allow to get the most out of the library without tearing your hair out.
