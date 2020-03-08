@@ -2,6 +2,10 @@
 
 All function information can also be found in the Scribble source code.
 
+&nbsp;
+
+### Core Functionality
+
 - [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
 - [`scribble_draw(x, y, content)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
 - [`scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_bbox)
@@ -23,6 +27,10 @@ All function information can also be found in the Scribble source code.
 - [`scribble_draw_set_animation(...)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_animation)
 - [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset)
 - [`scribble_draw_set_fade(fadeIn, position, method, smoothness)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_fade) **(candidate for deprecation)**
+
+&nbsp;
+
+### Extra Functionality
 
 *Typewriter* a.k.a *Autotype*
 
