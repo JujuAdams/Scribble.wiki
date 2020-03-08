@@ -4,7 +4,6 @@ Scribble is a text renderer for GameMaker Studio 2 using modern techniques with 
 
 &nbsp;
 
-|About & Support       | Features             | Setting Up           | GML Functions        |
 |![About & Support](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/aboutsupport.png)|![Features](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/features.png)|![Setting Up](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/settingup.png)|![GML Functions](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/functions.png)|
 |----------------------|----------------------|----------------------|----------------------|
 | [About & Support](https://github.com/JujuAdams/scribble/wiki/About-&-Support) | [Features](https://github.com/JujuAdams/scribble/wiki/Features) | [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up) | [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions) |
