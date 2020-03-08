@@ -2,6 +2,8 @@ Scribble is built and maintained by [@jujuadams](https://twitter.com/jujuadams) 
 
 ...but many people have contributed to Scribble's development. They've reported bugs, provided feedback, and suggested features. Juju would like to thank glitchroy, Mark Turner, DragoniteSpam, sp202, Rob van Saaze, soVes, and @stoozey_ for their support.
 
+-----
+
 If you'd like to report a bug please use the repo's [Issues page](https://github.com/JujuAdams/scribble/issues). Scribble is constantly being maintained and upgraded; bugs are usually addressed within a few days of being reported.
 
 Scribble is supported for all GameMaker export modules, including consoles, with the exception that **HTML5 is not supported** due to [bugs in GameMaker's JavaScript runner](https://github.com/JujuAdams/scribble/issues/18).
