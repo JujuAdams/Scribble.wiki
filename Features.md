@@ -1,7 +1,7 @@
 Scribble is a comprehensive text rendering library designed to replace GameMaker's native [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/). Scribble improves upon GameMaker's text rendering and has a lot of very useful features:
 - In-line Text Formatting
 - Sprite insertion
-- Text Wrapping (including CJK-compatible wrapping)
+- Text Wrapping & Pages (including CJK-compatible wrapping)
 - Animated Effects
 - Typewriter (both per-character and per-line)
 - Pages
@@ -15,7 +15,7 @@ Scroll down to read more about each feature.
 
 One of the biggest problems with GameMaker's native `draw_text()` function is the clumsy and limited text formatting options. Draw state can only ever be applied to entire strings and splitting strings up to apply certain effects to specific parts is tedious and, more importantly, hard to do efficiently.
 
-Scribble offers flexible in-line formatting. Using a BBCode-like syntax for its in-line formatting, Scribble allows you to change colour, alignment, and font easily.
+Scribble offers flexible in-line formatting. Using a BBCode-like syntax for its in-line formatting, Scribble allows you to change colour, alignment, and font easily. Scribble also has selection of GameMaker-like draw state functions as well that affect the entire textbox.
 
 &nbsp;
 
@@ -25,7 +25,15 @@ A picture paints a thousand words - sometimes instead of using words to describe
 
 &nbsp;
 
-**Text Wrapping**
+**Text Wrapping & Pages**
+
+Text wrapping is a standard feature for lots of text renders, and Scribble is no different. The [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap) function 
+
+A lot of the time when dealing with text-heavy games you end up spending your time doing things that the game should be doing for you. Scribble, like many text renders, supports text wrapping to avoid having to manually insert [line breaks](https://en.wikipedia.org/wiki/Line_wrap_and_word_wrap), but Scribble also features automatic page breaks as well.
+
+Automatic page breaks are useful for lots of situations - when dealing with localised text where you don't know how many extra words will be needed, textboxes that might not always be the same size due to different device sizes, simplifying your writing process to totally remove needing to check where to split up text to fit into textboxes.
+
+Pages can be created two ways. Most people will want to let Scribble handle page breaks automatically: [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap) has a `maxLineHeight` optional argument. This is used to specify the maximum height of the textbox. Any text that would be drawn outside the textbox is instead pushed onto a new page. For those looking for a little more control, the text formatting command `[/page]` can be used to manually create a new page. Manual page breaks with `[/page]` are useful when localising to help language feel more natural.
 
 &nbsp;
 
@@ -34,16 +42,6 @@ A picture paints a thousand words - sometimes instead of using words to describe
 &nbsp;
 
 **Typewriter a.k.a _Autotype_**
-
-&nbsp;
-
-**Pages**
-
-A lot of the time when dealing with text-heavy games you end up spending your time doing things that the game should be doing for you. Scribble, like many text renders, supports text wrapping to avoid having to manually insert [line breaks](https://en.wikipedia.org/wiki/Line_wrap_and_word_wrap), but Scribble also features automatic page breaks as well.
-
-Automatic page breaks are useful for lots of situations - when dealing with localised text where you don't know how many extra words will be needed, textboxes that might not always be the same size due to different device sizes, simplifying your writing process to totally remove needing to check where to split up text to fit into textboxes.
-
-Pages can be created two ways. Most people will want to let Scribble handle page breaks automatically: [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap) has a `maxLineHeight` optional argument. This is used to specify the maximum height of the textbox. Any text that would be drawn outside the textbox is instead pushed onto a new page. For those looking for a little more control, the text formatting command `[/page]` can be used to manually create a new page. Manual page breaks with `[/page]` are useful when localising to help language feel more natural.
 
 &nbsp;
 
