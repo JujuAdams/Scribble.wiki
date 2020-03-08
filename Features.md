@@ -9,17 +9,7 @@ Scribble features:
 - High Performance: Vertex Buffers & Caching
 - Glyph & Shader Customisation
 
-Scribble has been tested on the following export targets:
-- Windows 10
-- MacOS
-- Ubuntu Linux
-- Nintendo Switch
-- PlayStation 4
-- Xbox One
-- iOS
-- Android
 
-Please note that Scribble is *not supported on HTML5*. Despite my best efforts, I've not been able to work around HTML5 bug in GameMaker.
 
 &nbsp;
 
