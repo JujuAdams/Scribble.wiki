@@ -20,7 +20,7 @@ All function information can also be found in the Scribble source code.
 - [`scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_bbox)
 - [`scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_quad)
 
-*Drawing Options* a.k.a. *"Draw State"*
+[*Drawing Options* a.k.a. "Draw State"](https://github.com/JujuAdams/scribble/wiki/Drawing-Options)
 
 - [`scribble_draw_set_box_align(boxHAlign, boxVAlign)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_box_align)
 - [`scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap)
