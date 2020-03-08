@@ -8,7 +8,7 @@
 
 [Text Formatting](https://github.com/JujuAdams/scribble/wiki/Text-Formatting)
 
-[Support](https://github.com/JujuAdams/scribble/wiki/Support)
+[About & Support](https://github.com/JujuAdams/scribble/wiki/Support)
 
 ------
 
