@@ -16,8 +16,8 @@ All function information can also be found in the Scribble source code.
 
 *Drawing Options* a.k.a. *"Draw State"*
 
-- [`scribble_draw_set_box_align()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_box_align)
-- [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap)
+- [`scribble_draw_set_box_align(boxHAlign, boxVAlign)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_box_align)
+- [`scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap)
 - [`scribble_draw_set_transform()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_transform)
 - [`scribble_draw_set_blend()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_blend)
 - [`scribble_draw_set_fade()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_fade) (candidate for deprecation)
