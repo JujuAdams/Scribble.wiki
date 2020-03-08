@@ -21,7 +21,7 @@ Scribble offers flexible in-line formatting. Using a BBCode-like syntax for its 
 
 **Sprite Insertion**
 
-A picture paints a thousand words - sometimes instead of using words to describe something in-game, using an in-line sprite does the job so much more efficiently. Scribble lets you insert sprites into the middle of strings with a single formatting tag. I've seen this used as a way to handle button prompts on console, for emojis, and to indicate resources e.g. for a strategy game.
+A picture paints a thousand words - sometimes instead of using words to describe something in-game, using an in-line sprite does the job so much more efficiently. Scribble lets you insert sprites into the middle of strings with a single formatting tag: you just type the name of the sprite enclosed with brackets e.g. `[sprCoin]`. The relevant sprite will be drawn right there in the text and even animates automatically. I've seen this used as a way to handle button prompts on console, for emojis, and to indicate resources e.g. for a strategy game.
 
 &nbsp;
 
