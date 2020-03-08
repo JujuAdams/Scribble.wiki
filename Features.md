@@ -19,6 +19,8 @@ Scribble has been tested on the following export targets:
 - iOS
 - Android
 
+Please note that Scribble is *not supported on HTML5*. Despite my best efforts, I've not been able to work around HTML5 bug in GameMaker.
+
 &nbsp;
 
 ### In-line Text Formatting
