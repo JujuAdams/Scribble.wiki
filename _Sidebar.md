@@ -4,6 +4,6 @@
 
 [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up)
 
-[Function List](https://github.com/JujuAdams/scribble/wiki/Function-List)
+[Functions](https://github.com/JujuAdams/scribble/wiki/Functions)
 
 [Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros)
