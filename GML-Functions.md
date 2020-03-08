@@ -34,7 +34,7 @@ All function information can also be found in the Scribble source code.
 
 ### Extra Functionality
 
-*Typewriter* a.k.a *Autotype*
+*Typewriter* a.k.a Autotype
 
 - [`scribble_autotype_fade_in(element, method, speed, smoothness)`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_fade_in)
 - [`scribble_autotype_fade_out(element, method, speed, smoothness)`](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_fade_out)
