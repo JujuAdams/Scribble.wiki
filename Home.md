@@ -9,4 +9,4 @@ Contributions and suggestions are always welcome. I'd say, at this point, a good
 | Comprehensive list of Scribble's features | Basic setup guide for new users | Every function in Scribble and how to use them in common situations |
 | [Features](https://github.com/JujuAdams/scribble/wiki/Features) | [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up) | [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions) |
 
-**This wiki is currently being built, please excuse any missing information.**
+**This wiki is currently being populated, please excuse any missing information.**
