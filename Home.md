@@ -4,4 +4,6 @@ Scribble is a text renderer for GameMaker Studio 2 using modern techniques, focu
 
 Contributions and suggestions are always welcome. I'd say, at this point, a good third of the features in Scribble have been suggested by its users. Scribble wouldn't be the same without your input! Fire me a tweet [@jujuadams](https://twitter.com/jujuadams) if you'd like to chat.
 
+[Function List](https://github.com/JujuAdams/scribble/wiki/Function-List)
+
 **This wiki is currently being built, please excuse any missing information.**
