@@ -10,6 +10,8 @@ Scribble features:
 - High Performance: Vertex Buffers & Caching
 - Glyph & Shader Customisation
 
+Scroll down to read more about each feature.
+
 &nbsp;
 
 **In-line Text Formatting**
