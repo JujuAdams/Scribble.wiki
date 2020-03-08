@@ -6,10 +6,10 @@ Contributions and suggestions are always welcome; many of Scribble's features ha
 
 &nbsp;
 
-| Features             | Setting Up           | GML Functions        |
-|----------------------|----------------------|----------------------|
-| Synopsis of Scribble's features | Basic setup guide for new users | Every Scribble function and how to use them in common situations |
-| [Features](https://github.com/JujuAdams/scribble/wiki/Features) | [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up) | [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions) |
+|About & Support       | Features             | Setting Up           | GML Functions        |
+|----------------------|----------------------|----------------------|----------------------|
+|Who made Scribble and how to get help| Synopsis of Scribble's features | Basic setup guide for new users | Every Scribble function and how to use them in common situations |
+| [About & Support](https://github.com/JujuAdams/scribble/wiki/About-&-Support) | [Features](https://github.com/JujuAdams/scribble/wiki/Features) | [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up) | [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions) |
 
 &nbsp;
 
