@@ -1,4 +1,4 @@
-Scribble is built and maintained by one person, [@jujuadams](https://twitter.com/jujuadams). Be nice to him! He works very hard!
+Scribble is built and maintained by one person, [@jujuadams](https://twitter.com/jujuadams).
 
 Many people have contributed to its development by reporting bugs, providing feedback, and suggesting features; Juju would like to thank glitchroy, Mark Turner, DragoniteSpam, sp202, Rob van Saaze, soVes, and @stoozey_ for their support.
 
