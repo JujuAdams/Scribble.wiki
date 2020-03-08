@@ -1,6 +1,8 @@
 **This wiki is currently being populated, please excuse any missing information.**
 
-All function information can be found in the Scribble source code.
+All function information can also be found in the Scribble source code.
+
+&nbsp;
 
 - [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
 - [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
