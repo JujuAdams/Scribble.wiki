@@ -32,9 +32,6 @@ Scribble needs to access information that GameMaker generates. All this informat
 
 Finally, we need to add some code that tells Scribble how to initialise the font. This is done through with two functions: `scribble_init()` and `scribble_add_font()`. Call `scribble_init()` first, and then add fonts with `scribble_add_font()`.
 
-***Please note** that Scribble can only be initialised once which means all Scribble fonts should be defined at the same time.*
-
-e.g.
 ```gml
 //Start initialisation:
 //  The font directory is set as the root of the sandbox
