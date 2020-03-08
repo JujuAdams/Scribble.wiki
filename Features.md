@@ -11,6 +11,8 @@ Scribble is supported for all GameMaker export modules, including consoles, with
 
 Scroll down to read more about each feature.
 
+Scribble will never truly be finished because contributions and suggestions from new users are always welcome. Scribble wouldn't be the same without your input! Make a suggestion on the repo's [Issues page](https://github.com/JujuAdams/scribble/issues) if you'd like a feature to be added.
+
 &nbsp;
 
 **In-line Text Formatting & Sprite Insertion**
