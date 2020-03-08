@@ -1,8 +1,8 @@
-**This function is a candidate for deprecation.&& Please contact [@jujuadams](https://twitter.com/jujuadams) to discuss this change.
+**This function is a candidate for deprecation.** Please contact [@jujuadams](https://twitter.com/jujuadams) to discuss this change.
 
 ```
 Sets Scribble's fade in/out state. This is a manual alternative to using the "autotype" feature.
-N.B. Using this script will not trigger autotype events.
+Using this script will not trigger autotype events.
 
 @param fadeIn       Whether to fade in or out (boolean).
 @param position     The position of the fade effect. See below for more details.
