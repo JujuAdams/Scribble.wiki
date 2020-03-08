@@ -4,19 +4,21 @@ All function information can also be found in the Scribble source code.
 
 &nbsp;
 
-### Core Functionality
-
-- [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
-- [`scribble_draw(x, y, content)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
-- [`scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_bbox)
-- [`scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_quad)
+### Core Scripts
 
 *Initialisation*
 
+- [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
 - [`scribble_init(fontDirectory, defaultFont, autoScan)`](https://github.com/JujuAdams/scribble/wiki/scribble_init)
 - [`scribble_add_font(fontName, path)`](https://github.com/JujuAdams/scribble/wiki/scribble_add_font)
 - [`scribble_add_spritefont(fontName, mapString, separation, [spaceWidth])`](https://github.com/JujuAdams/scribble/wiki/scribble_add_spritefont)
 - [`scribble_add_color(name, colour, [colourIsGameMakerBGR])`](https://github.com/JujuAdams/scribble/wiki/scribble_add_color)
+
+*Drawing*
+
+- [`scribble_draw(x, y, content)`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
+- [`scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_bbox)
+- [`scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`](https://github.com/JujuAdams/scribble/wiki/scribble_get_quad)
 
 *Drawing Options* a.k.a. *"Draw State"*
 
