@@ -4,6 +4,8 @@
 
 [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up)
 
+[Text Formatting](https://github.com/JujuAdams/scribble/wiki/Text-Formatting)
+
 [Functions](https://github.com/JujuAdams/scribble/wiki/Functions)
 
 [Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros)
