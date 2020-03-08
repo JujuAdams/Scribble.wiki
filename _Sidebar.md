@@ -1,3 +1,5 @@
-- [Home](https://github.com/JujuAdams/scribble/wiki/)
-- [Function List](https://github.com/JujuAdams/scribble/wiki/Function-List)
-- [Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros)
+[Home](https://github.com/JujuAdams/scribble/wiki/)
+
+[Function List](https://github.com/JujuAdams/scribble/wiki/Function-List)
+
+[Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros)
