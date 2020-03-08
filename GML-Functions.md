@@ -9,10 +9,10 @@ All function information can also be found in the Scribble source code.
 
 *Initialisation*
 
-- [`scribble_init()`](https://github.com/JujuAdams/scribble/wiki/scribble_init)
-- [`scribble_add_font()`](https://github.com/JujuAdams/scribble/wiki/scribble_add_font)
-- [`scribble_add_spritefont()`](https://github.com/JujuAdams/scribble/wiki/scribble_add_spritefont)
-- [`scribble_add_color()`](https://github.com/JujuAdams/scribble/wiki/scribble_add_color)
+- [`scribble_init(fontDirectory, defaultFont, autoScan)`](https://github.com/JujuAdams/scribble/wiki/scribble_init)
+- [`scribble_add_font(fontName, path)`](https://github.com/JujuAdams/scribble/wiki/scribble_add_font)
+- [`scribble_add_spritefont(fontName, mapString, separation, [spaceWidth])`](https://github.com/JujuAdams/scribble/wiki/scribble_add_spritefont)
+- [`scribble_add_color(name, colour, [colourIsGameMakerBGR])`](https://github.com/JujuAdams/scribble/wiki/scribble_add_color)
 
 *Drawing Options* a.k.a. *"Draw State"*
 
