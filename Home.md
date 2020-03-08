@@ -8,6 +8,5 @@ Contributions and suggestions are always welcome. I'd say, at this point, a good
 |----------------------|----------------------|----------------------|
 | Comprehensive list of Scribble's features | Basic setup guide for new users | Every function in Scribble and how to use them in common situations |
 | [Features](https://github.com/JujuAdams/scribble/wiki/Features) | [Setting Up](https://github.com/JujuAdams/scribble/wiki/Setting-Up) | [Functions](https://github.com/JujuAdams/scribble/wiki/Functions-List) |
-|
 
 **This wiki is currently being built, please excuse any missing information.**
