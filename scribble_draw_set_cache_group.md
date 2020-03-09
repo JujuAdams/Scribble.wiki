@@ -4,17 +4,9 @@
 
 |Argument|Name        |Purpose                                                               |
 |--------|------------|----------------------------------------------------------------------|
-|0       |`cacheGroup`|Directory to look in (relative to GameMaker's file sandbox) for font .yy files  |
-|1       |`allowDraw` |Name of the default Scribble font to use, as a string             |
-|2       |`freeze`    |Whether or not to automatically find normal font .yy files in the font directory.|
-
-```
-Sets Scribble's current cache group
-
-@param cacheGroup   The cache group that stores the Scribble data. If this argument is <undefined>, the default cache group will be used instead.
-@param allowDraw    Whether to draw the text. Defaults to <true>. Set this optional arugment to <false> to pre-cache text.
-@param freeze       Whether to freeze the vertex buffers or not. Substantially increase up-front caching cost but makes drawing faster
-```
+|0       |`cacheGroup`|Cache group to use for storing text elements. If this argument is `undefined`, the default cache group will be used instead|
+|1       |`allowDraw` |Whether to draw the text. Defaults to `true`. Set this arugment to `false` to pre-cache text             |
+|2       |`freeze`    |Whether to freeze the vertex buffers or not. This substantially increase up-front caching cost but makes drawing much faster|
 
 Scribble uses cache groups to help manage memory. Scribble text that has been added to a cache group will be automatically destroyed if one of two things happens:
 1.`scribble_cache_group_flush()` has been called targetting the text's cache group
