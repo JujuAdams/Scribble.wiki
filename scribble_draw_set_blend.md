@@ -1,4 +1,4 @@
-`scribble_draw_set_blend(colour, alpha)`
+`scribble_draw_set_blend(color, alpha)`
 
 **Returns:** N/A (`0`)
 
