@@ -16,6 +16,7 @@
 - scribble_draw(x, y, content)
 - scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
 - scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
+- **+ scribble_cache(string, cacheGroup, freeze)**
 
 ~~*Drawing Options* a.k.a. "Draw State"~~
 
@@ -36,7 +37,7 @@
 - scribble_type_in(element, method, speed, smoothness)
 - scribble_type_out(element, method, speed, smoothness)
 - scribble_type_skip(element)
-- **scribble_type_set(element, method, position, smoothness)**
+- **+ scribble_type_set(element, method, position, smoothness)**
 - scribble_type_get(element)
 - scribble_type_set_sound(element, soundArray, overlap)
 - scribble_type_add_event(name, script)
