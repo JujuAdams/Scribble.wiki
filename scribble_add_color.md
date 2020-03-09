@@ -1,9 +1,11 @@
-```
-Adds a custom colour for use as an in-line colour definition for scribble_draw().
+`scribble_add_color(name, color, [colorIsGameMakerBGR])`
 
-@param name                     String name of the colour
-@param colour                   The colour itself as a 24-bit integer
-@param [colourIsGameMakerBGR]   Whether the colour is in GameMaker's propriatery 24-bit BGR colour format. Defaults to <false>.
+**Returns:** N/A (`0`)
 
-All optional arguments accept <undefined> to indicate that the default value should be used.
-```
+|Argument|Name                   |Purpose                                                               |
+|--------|-----------------------|----------------------------------------------------------------------|
+|0       |`fontDirectory`        |Name to use for the color, as a string                                |
+|1       |`defaultFont`          |The color itself as a 24-bit integer                                  |
+|[2]     |`[colorIsGameMakerBGR]`|Whether the colour is in GameMaker's propriatery 24-bit BGR colour format. Defaults to `false`|
+
+`[colourIsGameMakerBGR]` can be given the value `undefined` to indicate that the default value should be used.
