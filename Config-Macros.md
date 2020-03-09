@@ -25,4 +25,5 @@
 
 //Colour blending
 #macro SCRIBBLE_DEFAULT_BLEND_COLOUR  c_white  //The default blend colour.
-#macro SCRIBBLE_DEFAULT_BLEND_ALPHA   1.0      //The default alpha.```
+#macro SCRIBBLE_DEFAULT_BLEND_ALPHA   1.0      //The default alpha.
+```
