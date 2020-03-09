@@ -15,7 +15,7 @@ Scribble configuration macros can be found in [`__scribble_config()`](https://gi
 |`SCRIBBLE_DEFAULT_BOX_HALIGN`    |`fa_left`    |Default alignment of the textbox. `fa_left` places the left-hand side of the box at the draw coordinate when using `scribble_draw()`|
 |`SCRIBBLE_DEFAULT_BOX_VALIGN`    |`fa_top`     |Default alignment of the textbox. `fa_top` places the top of the box at the draw coordinate when using `scribble_draw()`            |
 |**_Text Wrapping_**              |             |                                                                                                                                    |
-|`SCRIBBLE_DEFAULT_LINE_MIN_HEIGHT|`-1`         |Default minimum height of each line of text. Set to a negative value to use the height of a space character of the default font     |
+|`SCRIBBLE_DEFAULT_LINE_MIN_HEIGHT`|`-1`         |Default minimum height of each line of text. Set to a negative value to use the height of a space character of the default font     |
 |`SCRIBBLE_DEFAULT_MAX_WIDTH`     |`-1`         |Default maximum horizontal size of the textbox. Set to a negative value for no limit                                                |
 |`SCRIBBLE_DEFAULT_MAX_HEIGHT`    |`-1`         |Default maximum vertical size of the textbox. Set to a negative value for no limit                                                  |
 |**_Transform_**                  |             |                                                                                                                                    |
