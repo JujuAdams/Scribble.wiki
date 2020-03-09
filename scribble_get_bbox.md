@@ -1,6 +1,6 @@
 `scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`
 
-**Returns:** 4-element array containing the positions of the bounding box for a text element
+**Returns:** 4-element array containing the positions of the axis-aligned bounding box for a text element
 
 |Argument|Name           |Purpose                                                               |
 |--------|---------------|----------------------------------------------------------------------|
@@ -13,3 +13,5 @@
 |[6]     |`[bottomPad]`  |Extra space on the bottom of the textbox. Positive values create more space. Defaults to 0|
 
 The padding arguments can be given the value `undefined` to indicate that the default value should be used.
+
+The array returned by `scribble_get_bbox()` has four elements: The left, top, right, and bottom positions of the bounding box. 
