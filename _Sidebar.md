@@ -16,4 +16,4 @@
 
 [GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions)
 
-[__scribble_config()](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
+[Configuration](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
