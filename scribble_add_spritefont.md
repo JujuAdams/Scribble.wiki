@@ -16,6 +16,8 @@ Sprites used for spritefonts have specific requirements that must be met for Scr
 3) "Separate Texture Page" set to **off**
 4) The sprite must have a 1x1 pixel border around the edge
 
-Unlike [standard fonts](https://github.com/JujuAdams/scribble/wiki/scribble_add_font), spritefonts do **not** need to have any files added as Included Files. Additionally, spritefonts will **not** be added by using the `autoScan` feature of [`scribble_init()`](https://github.com/JujuAdams/scribble/wiki/scribble_init). Each spritefont must be added manually by calling `scribble_add_spritefont()`.
+Unlike [standard fonts](https://github.com/JujuAdams/scribble/wiki/scribble_add_font), spritefonts do **not** need to have any files added as Included Files.
+
+Spritefonts will **not** be added by using the `autoScan` feature of [`scribble_init()`](https://github.com/JujuAdams/scribble/wiki/scribble_init). Each spritefont must be added manually by calling `scribble_add_spritefont()`.
 
 `scribble_add_spritefont()` emulates the behaviour of [`font_add_sprite_ext()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/fonts/font_add_sprite_ext.html). For more information on the behaviour of [`font_add_sprite_ext()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/fonts/font_add_sprite_ext.html), please refer to the GameMaker Studio 2 documentation.
