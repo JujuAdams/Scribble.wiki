@@ -1,3 +1,7 @@
+`scribble_draw_set_blend(colour, alpha)`
+
+**Returns:** N/A (`0`)
+
 ```
 Sets Scribble's colour and alpha blending state.
 
