@@ -26,4 +26,7 @@ enum SCRIBBLE_QUAD
     X2, Y2, //Bottom left corner
     X3, Y3, //Bottom right corner
     __SIZE
-}```
+}
+```
+
+Thus the pair `{ array[SCRIBBLE_QUAD.X2], array[SCRIBBLE_QUAD.Y2] }` gives the bottom-left corner of the textbox.
