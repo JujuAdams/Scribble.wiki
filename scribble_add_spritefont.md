@@ -14,7 +14,7 @@ Sprites used for spritefonts have specific requirements that must be met for Scr
 1) Collision mask mode set to **Automatic**
 2) Colllision mask type set to **Precise Per Frame (Slow)**
 3) "Separate Texture Page" set to **off**
-4) The sprite must have at least a 1x1 pixel border around the edge
+4) The sprite must have at least a 1 pixel transparent border around the edge
 
 Unlike [standard fonts](https://github.com/JujuAdams/scribble/wiki/scribble_add_font), spritefonts do **not** need to have any files added as Included Files.
 
