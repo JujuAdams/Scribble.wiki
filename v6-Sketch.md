@@ -17,7 +17,6 @@
 - scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
 - scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
 - **+ scribble_cache(string, cacheGroup, freeze)**
-- **+ scribble_flush(cacheGroupOrElement)**
 
 ~~*Drawing Options* a.k.a. "Draw State"~~
 
@@ -56,6 +55,7 @@
 - ~~scribble_draw_set_state(stateArray)~~
 - ~~scribble_draw_set_cache_group(cacheGroup, allowDraw, freeze)~~
 - ~~scribble_cache_group_flush(cacheGroup)~~
+- **+ scribble_flush(cacheGroup)**
 - scribble_set_glyph_property(fontName, character, property, value, [relative])
 - scribble_get_glyph_property(fontName, character, property)
 - scribble_add_shader_effect(name, index)
