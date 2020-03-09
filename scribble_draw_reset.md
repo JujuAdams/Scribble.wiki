@@ -6,4 +6,4 @@
 |--------|----|-------|
 |None    |    |       |
 
-Resets Scribble's draw state, inheriting default values set in [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/scribble_config).
+Resets Scribble's draw state, inheriting default values set in [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config).
