@@ -12,10 +12,10 @@ Using this script will not trigger autotype events.
 @param position     The position of the fade effect. See below for more details.
 @param method       The fade method to use. See below for more details.
 @param smoothness   The smoothness of the fade effect. A value of "0" disables smooth fading.
-
-Scribble supports two fade effects:
-SCRIBBLE_TYPEWRITER_PER_CHARACTER: Fade each character individually. <position> is measured in "number of drawn characters"
-SCRIBBLE_TYPEWRITER_PER_LINE:      Fade each line of text as a group. <position> is measured in "number of lines of text"
 ```
+
+`scribble_draw_set_fade()` supports two fade effects:
+1. `SCRIBBLE_TYPEWRITER_PER_CHARACTER`: Fade each character individually. <position> is measured in "number of drawn characters"
+2. `SCRIBBLE_TYPEWRITER_PER_LINE`:  Fade each line of text as a group. <position> is measured in "number of lines of text"
 
 This script sets Scribble's draw state. All text drawn with [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw) will use these settings until they're overwritten, either by calling this script again or by calling [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset) or [`scribble_draw_set_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state).
