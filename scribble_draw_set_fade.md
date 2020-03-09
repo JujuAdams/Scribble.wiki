@@ -5,14 +5,13 @@ _**This function is a candidate for deprecation.** Please contact [@jujuadams](h
 **Returns:** N/A (`0`)
 
 ```
-Sets Scribble's fade in/out state. This is a manual alternative to using the "autotype" feature.
-Using this script will not trigger autotype events.
-
 @param fadeIn       Whether to fade in or out (boolean).
 @param position     The position of the fade effect. See below for more details.
 @param method       The fade method to use. See below for more details.
 @param smoothness   The smoothness of the fade effect. A value of "0" disables smooth fading.
 ```
+
+Sets Scribble's fade in/out state. This is a manual alternative to using the "autotype" feature. **Using this script will not trigger autotype events.**
 
 `scribble_draw_set_fade()` supports two fade effects:
 1. `SCRIBBLE_TYPEWRITER_PER_CHARACTER`: Fade each character individually. `position` is measured in "number of drawn characters"
