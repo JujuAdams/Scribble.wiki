@@ -4,7 +4,7 @@
 
 |Argument|Name      |Purpose                                                               |
 |--------|----------|----------------------------------------------------------------------|
-|0       |`fontName`|Name of the font to add **as a string**                               |
+|0       |`fontName`|Name of the font to add, as a string                                  |
 |[1]     |`[path]`  |File path for the font's .yy file, including the .yy extension, relative to the font directory defined by scribble_init(). If not specified, Scribble will look in the root of the font directory|
 
 Scribble requires that you explicitly initialise fonts for use with Scribble. This is a three-step process:
