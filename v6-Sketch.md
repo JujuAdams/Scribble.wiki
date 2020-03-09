@@ -16,11 +16,11 @@
 - scribble_draw(x, y, content)
 - scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
 - scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
-- **+ scribble_cache(string, cacheGroup, freeze)**
+- **+ scribble_cache(string, [cacheGroup], [freeze])**
 
 ~~*Drawing Options* a.k.a. "Draw State"~~
 
-- ~~scribble_draw_set_box_align(boxHAlign, boxVAlign~~
+- ~~scribble_draw_set_box_align(boxHAlign, boxVAlign)~~
 - ~~scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])~~
 - ~~scribble_draw_set_transform(xscale, yscale, angle)~~
 - ~~scribble_draw_set_blend(colour, alpha)~~
@@ -34,10 +34,10 @@
 
 *Typewriter*
 
-- scribble_type_in(element, method, speed, smoothness)
-- scribble_type_out(element, method, speed, smoothness)
+- **scribble_type_in(element, [speed], [smoothness], [perLine])**
+- **scribble_type_out(element, [speed], [smoothness], [perLine])**
 - scribble_type_skip(element)
-- **+ scribble_type_set(element, method, position, smoothness)**
+- **+ scribble_type_set(element, position, [smoothness], [perLine])**
 - scribble_type_get(element)
 - scribble_type_set_sound(element, soundArray, overlap)
 - scribble_type_add_event(name, script)
