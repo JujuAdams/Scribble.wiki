@@ -4,7 +4,7 @@
 
 |Argument|Name        |Purpose                      |
 |--------|------------|-----------------------------|
-|0       |`fontName`  |Font name of the target font, as a string|
+|0       |`fontName`  |The target font, as a string|
 |1       |`character` |Target character, as a string|
 |2       |`property`  |Property to return, see below|
 |3       |`value`     |The value to set|
