@@ -14,8 +14,8 @@
 *Drawing*
 
 - scribble_draw(x, y, content)
-- scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
-- scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
+- **scribble_get_bbox(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
+- **scribble_get_quad(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
 - **+ scribble_cache(string, [cacheGroup], [freeze])**
 
 ~~*Drawing Options* a.k.a. "Draw State"~~
