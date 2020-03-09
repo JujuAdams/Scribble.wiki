@@ -1,6 +1,6 @@
 `scribble_get_glyph_property(fontName, character, property)`
 
-**Returns:** N/A (`0`)
+**Returns:** Real-value for the specified property
 
 |Argument|Name       |Purpose                      |
 |--------|-----------|-----------------------------|
