@@ -9,6 +9,8 @@
 |2       |`separation`   |The space to leave between each letter                                         |
 |[3]     |`[spaceWidth]` |Pixel width of the space character. Defaults to emulating GameMaker's behaviour|
 
+`[spaceWidth]` can be given the value `undefined` to indicate that the default value should be used.
+
 `scribble_add_spritefont()` emulates the behaviour of [`font_add_sprite_ext()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/fonts/font_add_sprite_ext.html). For more information on the behaviour of [`font_add_sprite_ext()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/fonts/font_add_sprite_ext.html), please refer to the GameMaker Studio 2 documentation. Scribble spritefonts are "proportional", using GameMaker's terminology.
 
 Sprites used for spritefonts have specific requirements that must be met for Scribble to render them properly:
