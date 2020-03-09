@@ -1,12 +1,14 @@
-```
-Draws text using Scribble's formatting.
+`scribble_draw(x, y, content)`
 
-Returns: A Scribble text element (which is really a complex array)
-@param x                   The x position in the room to draw at.
-@param y                   The y position in the room to draw at.
-@param string(orElement)   The text to be drawn. See below for formatting help.
-                           Alternatively, you can pass a text element into this argument from a previous call to scribble_draw() e.g. for pre-caching.
-```
+**Returns:** A text element, as an an array
+
+|Argument|Name           |Purpose                                                               |
+|--------|---------|----------------------------------------------------------------------|
+|0       |`x`      |x position in the room to draw at|
+|1       |`y`      |y position in the room to draw at|
+|2       |`content`|Either:
+1. A string to be drawn
+2. A previously created text element|
 
 The following is a list of all text formatting options natively supported by Scribble:
 
