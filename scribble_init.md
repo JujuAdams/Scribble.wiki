@@ -1,6 +1,6 @@
 `scribble_init(fontDirectory, defaultFont, autoScan)`
 
-**Returns:** `0`
+**Returns:** N/A (`0`)
 
 |Argument|Name           |Purpose                                                               |
 |--------|---------------|----------------------------------------------------------------------|
