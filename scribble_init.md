@@ -1,3 +1,5 @@
+`scribble_init(fontDirectory, defaultFont, autoScan)`
+
 |Argument|Name           |Purpose                                                               |
 |--------|---------------|----------------------------------------------------------------------|
 |0       |`fontDirectory`|The directory to look in (relative to game_save_id) for font .yy files|
