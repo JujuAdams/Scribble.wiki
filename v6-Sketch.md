@@ -35,7 +35,8 @@
 *Typewriter*
 
 - **+ scribble_type_set(element, position, [smoothness], [perLine])**
-- **+ scribble_type_get(element)**
+- **scribble_type_get(element)**
+- **scribble_type_get_percent(element)**
 - **scribble_type_in(element, [speed], [smoothness], [perLine])**
 - **scribble_type_out(element, [speed], [smoothness], [perLine])**
 - scribble_type_skip(element)
