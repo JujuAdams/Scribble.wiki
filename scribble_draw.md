@@ -6,9 +6,7 @@
 |--------|---------|----------------------------------------------------------------------|
 |0       |`x`      |x position in the room to draw at|
 |1       |`y`      |y position in the room to draw at|
-|2       |`content`|Either:
-1. A string to be drawn
-2. A previously created text element|
+|2       |`content`|Either:<br>1. A string to be drawn<br>2. A previously created text element|
 
 The following is a list of all text formatting options natively supported by Scribble:
 
