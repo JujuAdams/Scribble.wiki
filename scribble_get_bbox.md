@@ -4,7 +4,7 @@
 
 |Argument|Name           |Purpose                                                               |
 |--------|---------------|----------------------------------------------------------------------|
-|0       |`content`      |Either:<br>1. A string to be drawn<br>2. A previously created text element|
+|0       |`content`      |Either:<br>1. A string<br>2. A previously created text element|
 |1       |`x`            |x position in the room to draw at                                     |
 |2       |`y`            |y position in the room to draw at                                     |
 |[3]     |`[leftPad]`    |Extra space on the left-hand side of the textbox. Positive values create more space. Defaults to 0|
