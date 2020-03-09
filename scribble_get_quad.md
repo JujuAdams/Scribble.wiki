@@ -1,6 +1,6 @@
 `scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])`
 
-**Returns:** 8-element array containing the positions of each corner of the text element's box (use the `SCRIBBLE_QUAD` enum to get each coordinate pair)
+**Returns:** 8-element array containing 4 coordinates pairs, which are the positions of each corner of the textbox (use the `SCRIBBLE_QUAD` enum to get each coordinate pair)
 
 |Argument|Name           |Purpose                                                               |
 |--------|---------------|----------------------------------------------------------------------|
