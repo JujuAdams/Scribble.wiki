@@ -1,6 +1,8 @@
-```
-Defines an effect name, allowing for behaviours to be set in scribble_draw() and passed to a shader
+`sscribble_add_shader_effect(name, index)`
 
-@param name    Effect name, as a string
-@param index   Integer effect index, from 1 to SCRIBBLE_MAX_MAX_EFFECTS-1 inclusive
-```
+**Returns:** N/A (`0`)
+
+|Argument|Name   |Purpose                                                                 |
+|--------|-------|------------------------------------------------------------------------|
+|0       |`name` |Effect name, as a string                                                |
+|1       |`index`|Integer effect index, from `1` to `SCRIBBLE_MAX_MAX_EFFECTS-1` inclusive|
