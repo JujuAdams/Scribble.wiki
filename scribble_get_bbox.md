@@ -14,4 +14,4 @@
 
 The padding arguments can be given the value `undefined` to indicate that the default value should be used.
 
-The array returned by `scribble_get_bbox()` has four elements: The left, top, right, and bottom positions of the bounding box. 
+The array returned by `scribble_get_bbox()` has 4 elements: The left, top, right, and bottom positions of the bounding box.
