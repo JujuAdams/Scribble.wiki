@@ -1,14 +1,11 @@
-```
-Adds a normal font for use with Scribble.
+`scribble_add_font(fontName, [path])`
 
-@param fontName   String name of the font to add.
-@param [path]     File path for the font's .yy file, including the .yy extension, relative to the font directory defined by scribble_init().
-                  If not specified, Scribble will look in the root of the font directory.
+**Returns:** N/A (`0`)
 
-Scribble requires all standard fonts to have their .yy file added as an included file
-This means every time you modify a font you also need to update the included .yy file
-(Including .yy files isn't necessary for spritefonts)
-```
+|Argument|Name      |Purpose                                                               |
+|--------|----------|----------------------------------------------------------------------|
+|0       |`fontName`|Name of the font to add **as a string**                               |
+|[1]     |`[path]`  |File path for the font's .yy file, including the .yy extension, relative to the font directory defined by scribble_init(). If not specified, Scribble will look in the root of the font directory|
 
 Scribble requires that you explicitly initialise fonts for use with Scribble. This is a three-step process:
 
