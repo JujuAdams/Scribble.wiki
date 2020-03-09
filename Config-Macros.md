@@ -19,9 +19,9 @@ Scribble configuration macros can be found in [`__scribble_config()`](https://gi
 |`SCRIBBLE_DEFAULT_MAX_WIDTH`     |`-1`         |Default maximum horizontal size of the textbox. Set to a negative value for no limit                                                |
 |`SCRIBBLE_DEFAULT_MAX_HEIGHT`    |`-1`         |Default maximum vertical size of the textbox. Set to a negative value for no limit                                                  |
 |**_Transform_**                  |             |                                                                                                                                    |
-|`SCRIBBLE_DEFAULT_XSCALE`        |`1`          |Default x scale of the textbox                                                                                                      |
-|`SCRIBBLE_DEFAULT_YSCALE`        |`1`          |Default y scale of the textbox                                                                                                      |
-|`SCRIBBLE_DEFAULT_ANGLE`         |`0`          |Default rotation of the textbox                                                                                                     |
+|`SCRIBBLE_DEFAULT_XSCALE`        |`1.0`        |Default x scale of the textbox                                                                                                      |
+|`SCRIBBLE_DEFAULT_YSCALE`        |`1.0`        |Default y scale of the textbox                                                                                                      |
+|`SCRIBBLE_DEFAULT_ANGLE`         |`0.0`        |Default rotation of the textbox                                                                                                     |
 |**_Color Blending_**             |             |                                                                                                                                    |
 |`SCRIBBLE_DEFAULT_BLEND_COLOUR`  |`c_white`    |Default blend colour                                                                                                                |
 |`SCRIBBLE_DEFAULT_BLEND_ALPHA`   |`1.0`        |Default alpha                                                                                                                       |
