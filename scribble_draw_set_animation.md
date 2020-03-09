@@ -1,3 +1,7 @@
+`scribble_draw_set_animation(...)`
+
+**Returns:** N/A (`0`)
+
 ```
 Sets the various properties of Scribble's dynamic rendering.
 
