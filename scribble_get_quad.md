@@ -13,3 +13,17 @@
 |[6]     |`[bottomPad]`  |Extra space on the bottom of the textbox. Positive values create more space. Defaults to 0|
 
 The padding arguments can be given the value `undefined` to indicate that the default value should be used.
+
+The array returned by `scribble_get_bbox()` has 8 elements organised into 4 pairs of values. Taken together, these 4 coordinate pairs give the exact position of each corner of the textbox, even after it has been rotated/scaled etc.
+
+The `SCRIBBLE_QUAD` enum exists to help unpack the array that `scribble_get_quad()` returns:
+
+```
+enum SCRIBBLE_QUAD
+{
+    X0, Y0, //Top left corner
+    X1, Y1, //Top right corner
+    X2, Y2, //Bottom left corner
+    X3, Y3, //Bottom right corner
+    __SIZE
+}```
