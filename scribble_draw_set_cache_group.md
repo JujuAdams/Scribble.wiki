@@ -6,7 +6,7 @@
 |--------|------------|----------------------------------------------------------------------|
 |0       |`cacheGroup`|Cache group to use for storing text elements. If this argument is `undefined`, the default cache group will be used instead|
 |1       |`allowDraw` |Whether to draw the text. Defaults to `true`. Set this arugment to `false` to pre-cache text             |
-|2       |`freeze`    |Whether to freeze text vertex buffers or not. This substantially increase up-front caching cost but makes drawing much faster|
+|2       |`freeze`    |Whether to freeze text vertex buffers or not. This substantially increases the time taken to cache news strings but makes drawing much faster|
 
 Scribble uses cache groups to help manage memory. Scribble text that has been added to a cache group will be automatically destroyed if one of two things happens:
 1.`scribble_cache_group_flush()` has been called targetting the text's cache group
