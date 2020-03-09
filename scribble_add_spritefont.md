@@ -10,7 +10,7 @@ Scribble's spritefonts emulate GameMaker's native behaviour. Spritefonts otherwi
 All Scribble spritefonts are proportional as per GameMaker's font_add_sprite_ext() function.
 ```
 
-Sprites used for spritefonts have specific requirement that must be met for Scribble to render them properly:
+Sprites used for spritefonts have specific requirements that must be met for Scribble to render them properly:
 1) Collision mask mode set to **Automatic**
 2) Colllision mask type set to **Precise Per Frame (Slow)**
 3) "Separate Texture Page" set to **off**
