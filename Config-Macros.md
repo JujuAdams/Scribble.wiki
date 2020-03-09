@@ -1,3 +1,5 @@
+Scribble configuration macros can be found in [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config) in your project.
+
 |Macro                            |Typical value|Purpose                                                                                                                             |
 |---------------------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------|
 |**_General_**                    |             |                                                                                                                                    |
