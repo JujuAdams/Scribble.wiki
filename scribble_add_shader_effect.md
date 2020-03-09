@@ -1,4 +1,4 @@
-`sscribble_add_shader_effect(name, index)`
+`scribble_add_shader_effect(name, index)`
 
 **Returns:** N/A (`0`)
 
