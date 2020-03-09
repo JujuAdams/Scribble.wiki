@@ -1,12 +1,11 @@
-Scribble requires that you explicitly initialise fonts for use with Scribble. This is a three-step process:
+Spritefonts work similarly to standard fonts and they are interchangeable when drawing text. They do, however, have some key differences during setup:
 
-1) Add a normal GameMaker font resource through the IDE
-2) Add the font's .yy file as an Included File (found in the font's folder in the project directory)
-3) Call `scribble_add_spritefont()` targeting the font
+1) Spritefonts use a sprite asset rather than a font asset
+2) Spritefonts do not require a .yy file to be added as an included file
+3) Spritefonts will not be found using the autoscan feature of `scribble_init()` and must be added manually in code
+4) Use `scribble_add_spritefont()` instead of `scribble_add_font()`
 
-Scribble needs to access information that GameMaker generates. All this information is contained in a single .yy file in the font's folder on disk inside the project directory. This file can sometimes be frustrating to locate, but fortunately there's a shortcut we can take. In the IDE, Navigate to the font resource you wish to add and right click on it. From the drop-down menu, select "Show In Explorer". A window will open showing various files for the font resource. You can drag-and-drop the .yy file into the GameMaker IDE to add it as an Included File.
-
-***Please note** that if you change any font properties then the associated .yy file in Included Files will need to be updated too.*
+***Please note** that a sprite used for a spritefont must have its collision type set to "Precise Per Frame"*
 
 ```
 Adds a spritefont for use with Scribble.
