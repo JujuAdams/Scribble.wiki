@@ -1,6 +1,6 @@
 `scribble_draw(x, y, content)`
 
-**Returns:** A text element, as an an array
+**Returns:** The text element used to draw the content, as an an array
 
 |Argument|Name           |Purpose                                                               |
 |--------|---------|----------------------------------------------------------------------|
