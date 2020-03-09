@@ -5,8 +5,8 @@
 |Argument|Name           |Purpose                                                               |
 |--------|---------------|----------------------------------------------------------------------|
 |0       |`content`      |Either:<br>1. A string<br>2. A previously created text element|
-|1       |`x`            |x position in the room to draw at                                     |
-|2       |`y`            |y position in the room to draw at                                     |
+|1       |`x`            |x position in the room                                     |
+|2       |`y`            |y position in the room                                     |
 |[3]     |`[leftPad]`    |Extra space on the left-hand side of the textbox. Positive values create more space. Defaults to 0|
 |[4]     |`[topPad]`     |Extra space on the top of the textbox. Positive values create more space. Defaults to 0|
 |[5]     |`[rightPad]`   |Extra space on the right-hand side of the textbox. Positive values create more space. Defaults to 0|
