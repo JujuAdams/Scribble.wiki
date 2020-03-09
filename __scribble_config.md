@@ -2,7 +2,9 @@
 
 **Returns:** N/A (`0`)
 
-&nbsp;
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
 
 `__scribble_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Scribble to work.
 
