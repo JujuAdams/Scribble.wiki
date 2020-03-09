@@ -17,7 +17,7 @@
 - scribble_get_bbox(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
 - scribble_get_quad(content, x, y, [leftPad], [topPad], [rightPad], [bottomPad])
 
-*Drawing Options* a.k.a. "Draw State"
+~~*Drawing Options* a.k.a. "Draw State"~~
 
 - scribble_draw_set_box_align(boxHAlign, boxVAlign
 - scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])
