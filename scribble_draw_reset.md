@@ -1,5 +1,9 @@
-```
-Resets Scribble's draw state to use pass-through values, inheriting defaults set in __scribble_config().
-```
+`scribble_draw_reset()`
 
-Please see [Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros) for an explanation of what default values are available.
+**Returns:** N/A (`0`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+Resets Scribble's draw state to use pass-through values, inheriting defaults set in [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/scribble_config). Please see [Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros) for an explanation of what default values are available.
