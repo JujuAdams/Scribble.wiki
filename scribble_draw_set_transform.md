@@ -1,3 +1,5 @@
+`scribble_draw_set_transform(xscale, yscale, angle)`
+
 ```
 Sets Scribble's scaling and rotation state.
 
