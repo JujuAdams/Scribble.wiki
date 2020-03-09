@@ -1,14 +1,15 @@
-```
-Adds a spritefont for use with Scribble.
+`scribble_add_spritefont(fontName, mapString, separation, [spaceWidth])`
 
-@param fontName       String name of the spritefont to add.
-@param mapString      String from which sprite sub-image order is taken. (Same behaviour as GameMaker's native font_add_sprite_ext())
-@param separation     The space to leave between each letter. (Same behaviour as GameMaker's native font_add_sprite_ext())
-@param [spaceWidth]   Pixel width of the space character. Defaults to emulating GameMaker's behaviour.
+**Returns:** N/A (`0`)
 
-Scribble's spritefonts emulate GameMaker's native behaviour. Spritefonts otherwise behave indentically to normal fonts within Scribble.
-All Scribble spritefonts are proportional as per GameMaker's font_add_sprite_ext() function.
-```
+|Argument|Name           |Purpose                                                               |
+|--------|---------------|----------------------------------------------------------------------|
+|0       |`fontName`     |String name of the spritefont to add|
+|1       |`mapString`    |String from which sprite sub-image order is taken (Same behaviour as GameMaker's native font_add_sprite_ext())|
+|2       |`separation`   |The space to leave between each letter (Same behaviour as GameMaker's native font_add_sprite_ext())|
+|[3]     |`[spaceWidth]` |Pixel width of the space character. Defaults to emulating GameMaker's behaviour|
+
+Spritefonts are proportional as per GameMaker's font_add_sprite_ext() function.
 
 Sprites used for spritefonts have specific requirements that must be met for Scribble to render them properly:
 1) Collision mask mode set to **Automatic**
