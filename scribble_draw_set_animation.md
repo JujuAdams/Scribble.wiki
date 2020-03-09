@@ -13,7 +13,7 @@
 |[6] |`rainbowSpeed`   |Cycling speed of the [rainbow] effect. Increase to make colour scrolling faster                                              |
 |[7] |`wobbleAngle`    |Maximum angular offset of the `[wobble]` effect                                                   |
 |[8] |`wobbleFrequency`|Speed of the `[wobble]` effect. Larger numbers cause text to oscillate faster                                                            |
-|[9] |`pulseScale`     |                                                                                                                              |
-|[10]|`pulseSpeed`     |                                                                                                                              |
+|[9] |`pulseScale`     |Maximum scale of the `[pulse]` effect                                                                      |
+|[10]|`pulseSpeed`     |Speed of the `[pulse]` effect. Larger values will cause text to shrink and grow faster                                                                          |
 
 _This script sets Scribble's draw state. All text drawn with [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw) will use these settings until they're overwritten, either by calling this script again or by calling [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset) or [`scribble_draw_set_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state)._
