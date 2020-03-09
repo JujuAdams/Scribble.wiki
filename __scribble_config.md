@@ -8,6 +8,8 @@
 
 This script holds a number of macros that customise the behaviour of Scribble. `__scribble_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Scribble to work.
 
+&nbsp;
+
 |Macro                            |Typical value|Purpose                                                                                                                             |
 |---------------------------------|-------------|------------------------------------------------------------------------------------------------------------------------------------|
 |**_General_**                    |             |                                                                                                                                    |
