@@ -1,5 +1,7 @@
 `scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])`
 
+**Returns:** N/A (`0`)
+
 |Argument|Name           |Purpose                                                               |
 |--------|---------------|----------------------------------------------------------------------|
 |0       |`content`      |Either:<br>1. A string<br>2. A previously created text element|
