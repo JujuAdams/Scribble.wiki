@@ -1,0 +1,13 @@
+```
+Adds a spritefont for use with Scribble.
+
+@param fontName       String name of the spritefont to add.
+@param mapString      String from which sprite sub-image order is taken. (Same behaviour as GameMaker's native font_add_sprite_ext())
+@param separation     The space to leave between each letter. (Same behaviour as GameMaker's native font_add_sprite_ext())
+@param [spaceWidth]   Pixel width of the space character. Defaults to emulating GameMaker's behaviour.
+
+Scribble's spritefonts emulate GameMaker's native behaviour. Spritefonts otherwise behave indentically to normal fonts within Scribble.
+All Scribble spritefonts are proportional as per GameMaker's font_add_sprite_ext() function.
+```
+
+For more information on the behaviour of [`font_add_sprite_ext()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/fonts/font_add_sprite_ext.html), please refer to the GameMaker Studio 2 documentation.
