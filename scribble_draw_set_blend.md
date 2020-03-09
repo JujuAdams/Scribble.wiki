@@ -8,7 +8,6 @@ The blend colour/alpha is applied at the end of the drawing pipeline. This is a 
 between draw_set_colour() and draw_text*(). Scribble's blend colour is instead similar to draw_sprite_ext()'s
 behaviour: The blend colour/alpha is applied multiplicatively with the source colour, in this case the source colour
 is whatever colour has been set using formatting tags in the input text string.
-
-This script "sets state". All text drawn with scribble_draw() will use these settings until they're overwritten,
-either by calling this script again or by calling scribble_draw_reset() / scribble_draw_set_state().
 ```
+
+This script sets Scribble's draw state. All text drawn with [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw) will use these settings until they're overwritten, either by calling this script again or by calling [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset) or [`scribble_draw_set_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state).
