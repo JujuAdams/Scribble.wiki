@@ -2,16 +2,11 @@
 
 **Returns:** N/A (`0`)
 
-```
-Sets Scribble's colour and alpha blending state.
+|Argument|Name   |Purpose                                                                         |
+|--------|-------|--------------------------------------------------------------------------------|
+|0       |`color`|Blend colour used when drawing text, applied multiplicatively                   |
+|1       |`alpha`|alpha used when drawing text, 0 being fully transparent and 1 being fully opaque|
 
-@param colour   The blend colour used when drawing text, applied multiplicatively.
-@param alpha    The alpha used when drawing text, 0 being fully transparent and 1 being fully opaque.
+The blend colour/alpha is applied at the end of the drawing pipeline. This is a little different to the interaction between [`draw_set_color()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/draw_set_colour.html) and [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/). Scribble's blend colour is instead similar to [`draw_sprite_ext()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/sprites_and_tiles/draw_sprite_ext.html)'s behaviour: The blend colour/alpha is applied multiplicatively with the source colour, in this case the source colour is whatever colour has been set using formatting tags in the input text string.
 
-The blend colour/alpha is applied at the end of the drawing pipeline. This is a little different to the interaction
-between draw_set_colour() and draw_text*(). Scribble's blend colour is instead similar to draw_sprite_ext()'s
-behaviour: The blend colour/alpha is applied multiplicatively with the source colour, in this case the source colour
-is whatever colour has been set using formatting tags in the input text string.
-```
-
-This script sets Scribble's draw state. All text drawn with [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw) will use these settings until they're overwritten, either by calling this script again or by calling [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset) or [`scribble_draw_set_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state).
+_This script sets Scribble's draw state. All text drawn with [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw) will use these settings until they're overwritten, either by calling this script again or by calling [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset) or [`scribble_draw_set_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state)._
