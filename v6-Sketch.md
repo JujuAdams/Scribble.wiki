@@ -19,13 +19,13 @@
 
 ~~*Drawing Options* a.k.a. "Draw State"~~
 
-- scribble_draw_set_box_align(boxHAlign, boxVAlign
-- scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])
-- scribble_draw_set_transform(xscale, yscale, angle)
-- scribble_draw_set_blend(colour, alpha)
-- scribble_draw_set_animation(...)
-- scribble_draw_reset()
-- scribble_draw_set_fade(fadeIn, position, method, smoothness) **(candidate for deprecation)**
+- ~~scribble_draw_set_box_align(boxHAlign, boxVAlign~~
+- ~~scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])~~
+- ~~scribble_draw_set_transform(xscale, yscale, angle)~~
+- ~~scribble_draw_set_blend(colour, alpha)~~
+- ~~scribble_draw_set_animation(...)~~
+- ~~scribble_draw_reset()~~
+- ~~scribble_draw_set_fade(fadeIn, position, method, smoothness)~~
 
 &nbsp;
 
