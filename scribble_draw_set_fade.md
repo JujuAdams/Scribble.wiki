@@ -1,4 +1,4 @@
-**This function is a candidate for deprecation.** Please contact [@jujuadams](https://twitter.com/jujuadams) to discuss this change.
+**This function is a candidate for deprecation.** Please contact [@jujuadams](https://twitter.com/jujuadams) to discuss this change. Please avoid using this function until its status is confirmed.
 
 ```
 Sets Scribble's fade in/out state. This is a manual alternative to using the "autotype" feature.
@@ -12,7 +12,6 @@ Using this script will not trigger autotype events.
 Scribble supports two fade effects:
 SCRIBBLE_TYPEWRITER_PER_CHARACTER: Fade each character individually. <position> is measured in "number of drawn characters"
 SCRIBBLE_TYPEWRITER_PER_LINE:      Fade each line of text as a group. <position> is measured in "number of lines of text"
-
-This script "sets state". All text drawn with scribble_draw() will use these settings until they're overwritten,
-either by calling this script again or by calling scribble_draw_reset() / scribble_draw_set_state().
 ```
+
+This script sets Scribble's draw state. All text drawn with [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw) will use these settings until they're overwritten, either by calling this script again or by calling [`scribble_draw_reset()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_reset) or [`scribble_draw_set_state()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_state).
