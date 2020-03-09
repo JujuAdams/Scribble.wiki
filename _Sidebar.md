@@ -12,8 +12,8 @@
 
 ------
 
-[GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions)
-
 [scribble_draw()](https://github.com/JujuAdams/scribble/wiki/scribble_draw)
+
+[GML Functions](https://github.com/JujuAdams/scribble/wiki/GML-Functions)
 
 [Config Macros](https://github.com/JujuAdams/scribble/wiki/Config-Macros)
