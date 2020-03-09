@@ -1,4 +1,4 @@
-**This function is a candidate for deprecation.** Please contact [@jujuadams](https://twitter.com/jujuadams) to discuss this change. Please avoid using this function until its status is confirmed.
+_**This function is a candidate for deprecation.** Please contact [@jujuadams](https://twitter.com/jujuadams) to discuss this change. Please avoid using this function until its status is confirmed._
 
 ```
 Sets Scribble's fade in/out state. This is a manual alternative to using the "autotype" feature.
