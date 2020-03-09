@@ -24,6 +24,6 @@ By default, all Scribble data is put into the same cache group, defined by the m
 
 Setting the macro `SCRIBBLE_CACHE_TIMEOUT` to `0` stops text from being flushed if it hasn't been drawn for a while; instead, you'll need to manually call `scribble_cache_group_flush()`, targetting the relevant cache group.
 
-If you're manually creating text elements by calling `scribble_draw()` directly, you can choose to opt out of using the cache. By setting the `cacheGroup` argument to `undefined`, Scribble will skip adding the data to the cache. However, this means that the data you create *will not be automatically destroyed*. To free memory you will have to call `scribble_cache_group_flush()` manually, using the Scribble text element as the argument.
+If you're manually creating text elements by calling `scribble_draw()` directly, you can choose to opt out of using any cache. By setting the `cacheGroup` argument to `undefined`, Scribble will skip adding the data to the cache. However, this means that the data you create *will not be automatically destroyed*. To free memory you will have to call `scribble_cache_group_flush()` manually, using the Scribble text element as the argument.
 
 To track how many text element exist at any one time, call `ds_map_size(global.scribble_alive)`.
