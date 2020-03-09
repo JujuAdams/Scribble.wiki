@@ -8,4 +8,4 @@
 |1       |`defaultFont`  |The name of the default Scribble font to use, as a string             |
 |2       |`autoScan`     |Whether or not to automatically find normal font .yy files in the font directory.|
 
-_**N.B.** The `autoScane` feature only works for normal fonts (non-spritefont), and only on desktop platforms._
+_**N.B.** The `autoScan` feature only works for normal fonts (non-spritefont), and only on desktop platforms._
