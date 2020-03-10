@@ -27,6 +27,11 @@
 - ~~scribble_draw_set_animation(...)~~
 - ~~scribble_draw_reset()~~
 - ~~scribble_draw_set_fade(fadeIn, position, method, smoothness)~~
+- **+ global.scribble_state_struct**
+- **+ #macro scribble_state global.scribble_state_struct**
+- **+ scribble_state_reset()**
+- **+ scribble_state_copy()**
+- **+ scribble_state_replace(stateStruct)**
 
 &nbsp;
 
