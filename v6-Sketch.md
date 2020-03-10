@@ -20,13 +20,13 @@
 
 ~~*Drawing Options* a.k.a. "Draw State"~~
 
-- **~~scribble_draw_set_box_align(boxHAlign, boxVAlign)~~**
-- **~~scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])~~**
-- **~~scribble_draw_set_transform(xscale, yscale, angle)~~**
-- **~~scribble_draw_set_blend(colour, alpha)~~**
-- **~~scribble_draw_set_animation(...)~~**
-- **~~scribble_draw_reset()~~**
-- **~~scribble_draw_set_fade(fadeIn, position, method, smoothness)~~**
+- **- ~~scribble_draw_set_box_align(boxHAlign, boxVAlign)~~**
+- **- ~~scribble_draw_set_wrap(minLineHeight, maxBoxWidth, [maxBoxHeight], [characterWrap])~~**
+- **- ~~scribble_draw_set_transform(xscale, yscale, angle)~~**
+- **- ~~scribble_draw_set_blend(colour, alpha)~~**
+- **- ~~scribble_draw_set_animation(...)~~**
+- **- ~~scribble_draw_reset()~~**
+- **- ~~scribble_draw_set_fade(fadeIn, position, method, smoothness)~~**
 - **+ global.scribble_state_struct**
 - **+ #macro scribble_state global.scribble_state_struct**
 - **+ scribble_state_reset()**
@@ -57,10 +57,10 @@
 
 *Advanced Things For Serious People*
 
-- **~~scribble_draw_get_state()~~**
-- **~~scribble_draw_set_state(stateArray)~~**
-- **~~scribble_draw_set_cache_group(cacheGroup, allowDraw, freeze)~~**
-- **~~scribble_cache_group_flush(cacheGroup)~~**
+- **- ~~scribble_draw_get_state()~~**
+- **- ~~scribble_draw_set_state(stateArray)~~**
+- **- ~~scribble_draw_set_cache_group(cacheGroup, allowDraw, freeze)~~**
+- **- ~~scribble_cache_group_flush(cacheGroup)~~**
 - **+ scribble_flush(cacheGroup)**
 - scribble_set_glyph_property(fontName, character, property, value, [relative])
 - scribble_get_glyph_property(fontName, character, property)
