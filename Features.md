@@ -31,7 +31,7 @@ You can read more about [text formatting here](https://github.com/JujuAdams/scri
 
 **Text Wrapping & Pages**
 
-Text wrapping is a standard feature for lots of text renders, and Scribble is no different. The [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap) function allows you to set the maximum width and height of your textbox. If Scribble sees that your text is going off the end of a line, it'll simply wrap around the text to the next line down.
+Text wrapping is a standard feature for lots of text renderers, and Scribble is no different. The [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap) function allows you to set the maximum width and height of your textbox. If Scribble sees that your text is going off the end of a line, it'll simply wrap around the text to the next line down.
 
 East Asian languages (Chinese, Japanese, Korean etc.) sometimes use different text wrapping rules to Latin and Cyrillic languages. Scribble supports this too - just set the `characterWrap` argument to `true` when using [`scribble_draw_set_wrap()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw_set_wrap) to allow Scribble to wrap text per character rather than per word.
 
