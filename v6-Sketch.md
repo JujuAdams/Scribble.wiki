@@ -70,7 +70,7 @@
 - **+ scribble_flush(cacheGroup)**
 - **+ scribble_type_set_raw(element, position, [fadeOut], [smoothness], [perLine])**
 - **+ scribble_type_get_raw(element)**
-- **+ scribble_type_length_raw(element)**
+- **+ scribble_type_length(content, [lines])**
 - scribble_set_glyph_property(fontName, character, property, value, [relative])
 - scribble_get_glyph_property(fontName, character, property)
 - **+ scribble_shader_add_uniform(uniformName, structName)**
