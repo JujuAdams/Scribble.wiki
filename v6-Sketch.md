@@ -38,9 +38,11 @@
 ### Draw State Struct
 
 - **+ global.scribble_state_struct_default**
+- **+ __scribble_default_state()** _for configuring the default draw state_
 - **+ global.scribble_state_struct**
 - **+ #macro scribble_state global.scribble_state_struct**
-- **+ #macro scribble_state_box_halign ((scribble_state).box_halign**<br>_etc._
+- **+ global.scribble_state_struct.fallback_character = "?"**
+- **#macro scribble_state_box_halign ((scribble_state).box_halign**<br>_etc._
 
 &nbsp;
 
