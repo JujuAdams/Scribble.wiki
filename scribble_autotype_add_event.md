@@ -14,4 +14,5 @@ Here's an example. Let's say we run this code in the Create event of an object:
 scribble_autotype_add_event("rumble", callbackRumble);
 scribble_draw_set_cache_group(undefined, false);
 scribble_draw("Here's some [rumble]screenshake!);
-scribble_draw_reset();```
+scribble_draw_reset();
+```
