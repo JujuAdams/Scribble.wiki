@@ -1,4 +1,4 @@
-_**This function is a candidate for deprecation.** Please contact [@jujuadams](https://twitter.com/jujuadams) to discuss this change. Please avoid using this function until its status is confirmed._
+_**This function is a candidate for deprecation.** Contact [@jujuadams](https://twitter.com/jujuadams) to discuss this change. Please avoid using this function until its status is confirmed._
 
 `scribble_draw_set_fade(fadeIn, position, method, smoothness)`
 
