@@ -41,7 +41,7 @@ The object will draw the text `Here's some rumble!`, slowly revealling the text 
 /// @param element
 /// @param parameterArray
 
-var _element = argument0;
+var _element = argument0; //Not used but good practice to label it
 var _parameter_array = argument1;
 
 var _amount = real(_parameter_array[0]);
