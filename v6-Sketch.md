@@ -18,6 +18,9 @@
 - **+ scribble_cache(string, [cacheGroup], [freeze])**
 - **scribble_get_bbox(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
 - **scribble_get_quad(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
+- **+ scribble_state_reset()**
+- **+ scribble_state_copy()**
+- **+ scribble_state_replace(stateStruct)**
 
 ~~*Drawing Options* a.k.a. "Draw State"~~
 
@@ -28,11 +31,13 @@
 - **- ~~scribble_draw_set_animation(...)~~**
 - **- ~~scribble_draw_reset()~~**
 - **- ~~scribble_draw_set_fade(fadeIn, position, method, smoothness)~~**
+
+&nbsp;
+
+### Draw State Struct
+
 - **+ global.scribble_state_struct**
 - **+ #macro scribble_state global.scribble_state_struct**
-- **+ scribble_state_reset()**
-- **+ scribble_state_copy()**
-- **+ scribble_state_replace(stateStruct)**
 
 &nbsp;
 
