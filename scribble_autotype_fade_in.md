@@ -13,4 +13,4 @@ The `method` argument allows you to choose between two behaviours to fade in tex
 
 How the text is revealed can be customised further by modifying the `smoothness` argument. A high value will cause text to be smoothly faded in whereas a smoothness of `0` will cause text to instantly pop onto the screen. For advanced users, custom shader code can be easily combined with the `smoothness` value to animate text as it fades in.
 
-[Events](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_add_event) (in-line scripts) will be executed as text fades in. This is a powerful tool and can be used to achieve many things, including triggering sound effects, changing character portraits, starting movement of in-game items, starting weather effects, and so on.
+[Events](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_add_event) (in-line scripts) will be executed as text fades in. This is a powerful tool and can be used to achieve many things, including triggering sound effects, changing character portraits, starting movement of instances, starting weather effects, giving the player items, and so on.
