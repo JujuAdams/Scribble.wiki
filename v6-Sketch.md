@@ -17,7 +17,7 @@
 - scribble_draw(x, y, content)
 - **+ scribble_cache(string, [cacheGroup], [freeze])**
 - **scribble_get_bbox(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
-- **scribble_get_quad(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
+- **- ~~scribble_get_quad(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])~~** (moved to **_Advanced_**)
 - **+ scribble_state_reset()**
 - **+ scribble_state_copy()**
 - **+ scribble_state_replace(stateStruct)**
@@ -67,6 +67,7 @@
 - **- ~~scribble_draw_set_state(stateArray)~~**
 - **- ~~scribble_draw_set_cache_group(cacheGroup, allowDraw, freeze)~~**
 - **- ~~scribble_cache_group_flush(cacheGroup)~~**
+- **+ scribble_get_quad(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
 - **+ scribble_flush(cacheGroup)**
 - scribble_set_glyph_property(fontName, character, property, value, [relative])
 - scribble_get_glyph_property(fontName, character, property)
