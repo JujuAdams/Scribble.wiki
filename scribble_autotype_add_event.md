@@ -11,12 +11,18 @@ Events are scripts that are executed during an [autotype fade in](https://github
 
 It is possible to send parameters into an executed script from your text. **Parameters passed into event scripts are only ever strings.** The syntax is similar to normal GameMaker functions; `[popup,0.1,0.2,hello world]` has three parameters: `0.1`, `0.2`, and `hello world`, all of which are strings.
 
-Scripts themselves are executed with two arguments:
+&nbsp;
+
+Event scripts are executed with two arguments:
 
 |Argument|Name            |Purpose                                                               |
 |--------|----------------|----------------------------------------------------------------------|
 |0       |`element`       |Text element that caused the script to be executed|
-|1       |`parameterArray`|An array of parametrs that were defined in the formatting tag in the text. See above|
+|1       |`parameterArray`|An array of strings that contains the parameters defined in the text. See above|
+
+It is important to format your scripts
+
+&nbsp;
 
 Here's an example. Let's say we run this code in the Create event of an object:
 ```
