@@ -27,7 +27,7 @@ Your script should be formatted such that they can unpack parameters from the pr
 Here's an example. Let's say we run this code in the Create event of an object:
 ```
 scribble_autotype_add_event("rumble", callbackRumble);
-element = scribble_draw("Here's some[rumble,2.5] rumble!);
+element = scribble_draw("Here's some[rumble,0.2] rumble!);
 scribble_autotype_fade_in(element, 0.5);
 ```
 And then in the Draw event we run:
@@ -48,4 +48,4 @@ var _amount = real(_parameter_array[0]);
 gamepad_set_vibration(global.current_gamepad, _amount, _amount);
 ```
 
-Here, `callbackRumble()` will fetch the parameter from the array and use it to vibrate the player's gamepad.
+Here, `callbackRumble()` will fetch the parameter from the array and use it to vibrate the player's gamepad. Given that the formatting tag was `[rumble,0.2]`, the function `gamepad_set_vibration()` will be given `0.2` as its input value.
