@@ -1,7 +1,3 @@
-**This wiki is currently being populated, please excuse any missing information.**
-
-&nbsp;
-
 ### Core Scripts
 
 *Initialisation*
