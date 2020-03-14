@@ -10,4 +10,4 @@
 
 It's quite common in games with typewriter-style text animations to have a "mumble" or "gibberish" sound effect that plays whilst text is being revealed. This function allows you to define an array of sound effects that will be randomly played as text is revealed.
 
-Setting the `overlap` value to 0 will ensure that sound effects never overlap, which is generally what's desirable, but can sound a bit stilted and unnatural. By **increasing** the `overlap` argument, sound effects will be played with a little bit of overlap which improves the effect considerably. A value around 30ms usually sounds ok.
+Setting the `overlap` value to 0 will ensure that sound effects never overlap at all, which is generally what's desirable, but can sound a bit stilted and unnatural. By **increasing** the `overlap` argument, sound effects will be played with a little bit of overlap which improves the effect considerably. A value around 30ms usually sounds ok.
