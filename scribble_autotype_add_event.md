@@ -1,6 +1,8 @@
-```
-Defines an event - a script that can be executed (with parameters) by an in-line command tag
+`scribble_autotype_add_event(name, script)`
 
-@param name     Event name, as a string
-@param script   Numerical script index e.g. your_script
-```
+**Returns:** N/A (`0`)
+
+|Argument|Name        |Purpose                                                               |
+|--------|------------|----------------------------------------------------------------------|
+|0       |`name`      |Name of the new formatting tag to add e.g. `rumble` adds the tag `[rumble]` for use|
+|1       |`script`    |Script asset to execute|
