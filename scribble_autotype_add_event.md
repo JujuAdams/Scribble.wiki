@@ -27,11 +27,25 @@ Your script should be formatted such that they can unpack parameters from the pr
 Here's an example. Let's say we run this code in the Create event of an object:
 ```
 scribble_autotype_add_event("rumble", callbackRumble);
-element = scribble_draw("Here's some[rumble,2.5] screenshake!);
+element = scribble_draw("Here's some[rumble,2.5] rumble!);
 scribble_autotype_fade_in(element, 0.5);
 ```
 And then in the Draw event we run:
 ```
 scribble_draw(x, y, element);
 ```
-The object will draw the text `Here's some screenshake!`, slowly revealling the text character by character. When the `e` of the word `some` is displayed, Scribble will automatically call the script `callbackRumble`.
+The object will draw the text `Here's some rumble!`, slowly revealling the text character by character. When the `e` of the word `some` is displayed, Scribble will automatically call the script `callbackRumble()`.
+
+```
+/// @description callbackRumble(element, parameterArray)
+/// @param element
+/// @param parameterArray
+
+var _element = argument0;
+var _parameter_array = argument1;
+
+var _amount = real(_parameter_array[0]);
+gamepad_set_vibration(global.current_gamepad, _amount, _amount);
+```
+
+Here, `callbackRumble()` will fetch the parameter from the array and use it to vibrate the player's gamepad.
