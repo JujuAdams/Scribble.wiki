@@ -42,12 +42,12 @@
 
 - **+ scribble_type_set_raw(element, position, [smoothness], [perLine])**
 - **+ scribble_type_get_raw(element)**
-- scribble_type_get(element)
+- **scribble_type_get(element)**
 - **scribble_type_in(element, [speed], [smoothness], [perLine])**
 - **scribble_type_out(element, [speed], [smoothness], [perLine])**
-- scribble_type_skip(element)
-- scribble_type_set_sound(element, soundArray, overlap)
-- scribble_type_add_event(name, script)
+- **scribble_type_skip(element)**
+- **scribble_type_set_sound(element, soundArray, overlap)**
+- **scribble_type_add_event(tagName, script)**
 
 *Pages*
 
