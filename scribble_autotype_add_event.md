@@ -20,7 +20,7 @@ Event scripts are executed with two arguments:
 |0       |`element`       |Text element that caused the script to be executed|
 |1       |`parameterArray`|An array of strings that contains the parameters defined in the text. See above|
 
-Your script should be formatted such that they can unpack parameters from the provided array.
+Your script should be formatted such that they can unpack parameters from the provided array. Scripts are executed in the scope of the instance that ran `scribble_draw()` and in the associated GameMaker object event (typically the Draw event).
 
 &nbsp;
 
