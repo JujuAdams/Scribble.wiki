@@ -71,6 +71,7 @@
 - **- ~~scribble_draw_set_cache_group(cacheGroup, allowDraw, freeze)~~**
 - **- ~~scribble_cache_group_flush(cacheGroup)~~**
 - **+ scribble_get_quad(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
+- **+ scribble_whitelist_sprite(sprite)**
 - **+ scribble_flush(cacheGroup)**
 - **+ scribble_type_set_raw(element, position, [fadeOut], [smoothness], [perLine])**
 - **+ scribble_type_get_raw(element)**
