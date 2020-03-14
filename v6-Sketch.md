@@ -17,7 +17,7 @@
 - scribble_draw(x, y, content)
 - **+ scribble_cache(string, [cacheGroup], [freeze])**
 - **scribble_get_bbox(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])**
-- **- ~~scribble_get_quad(x, y, content, [leftPad], [topPad], [rightPad], [bottomPad])~~** (moved to **_Advanced_**)
+- **- ~~scribble_get_quad(...)~~** (moved to **_Advanced_**)
 - **+ scribble_state_reset()**
 - **+ scribble_state_copy()**
 - **+ scribble_state_replace(stateStruct)**
