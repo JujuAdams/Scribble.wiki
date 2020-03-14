@@ -6,9 +6,9 @@
 |--------|------------|----------------------------------------------------------------------|
 |0       |`element`   |Text element to target. This element must have been created previously by [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)|
 
-The number returned by this function is as follows:
+The value returned by this function is as follows:
 
-|Returned value|Visibility             |
+|Value|Visibility             |
 |--------------|-----------------------|
 |`= 0`|No text is visible     |
 |`> 0`<br>`< 1`|Text is fading in. This value is the proportion of text that is visible e.g. `0.4` is 40% visibility|
