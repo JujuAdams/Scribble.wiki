@@ -12,10 +12,11 @@ Events are scripts that are executed during an [autotype fade in](https://github
 Here's an example. Let's say we run this code in the Create event of an object:
 ```
 scribble_autotype_add_event("rumble", callbackRumble);
-element = scribble_draw("Here's some [rumble,2.5]screenshake!);
+element = scribble_draw("Here's some[rumble,2.5] screenshake!);
 scribble_autotype_fade_in(element, 0.5);
 ```
 And then in the Draw event we run:
 ```
 scribble_draw(x, y, element);
 ```
+The object will draw the text `Here's some screenshake!`, slowly revealling the text character by character. When the `e` of the word `some` is displayed, Scribble will automatically call the script `callbackRumble`.
