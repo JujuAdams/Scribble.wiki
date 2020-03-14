@@ -10,7 +10,7 @@
 - scribble_init(fontDirectory, defaultFont, autoScan)
 - scribble_add_font(fontName, [path])
 - scribble_add_spritefont(fontName, mapString, separation, [spaceWidth])
-- scribble_add_color(name, colour, [colourIsGameMakerBGR])
+- scribble_add_color(name, color, [colourIsGameMakerBGR])
 
 *Drawing*
 
