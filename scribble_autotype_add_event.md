@@ -12,7 +12,7 @@ Events are scripts that are executed during an [autotype fade in](https://github
 Here's an example. Let's say we run this code in the Create event of an object:
 ```
 scribble_autotype_add_event("rumble", callbackRumble);
-element = scribble_draw("Here's some [rumble]screenshake!);
+element = scribble_draw("Here's some [rumble,2.5]screenshake!);
 scribble_autotype_fade_in(element, 0.5);
 ```
 And then in the Draw event we run:
