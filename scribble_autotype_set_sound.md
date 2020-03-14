@@ -6,7 +6,7 @@
 |--------|------------|----------------------------------------------------------------------|
 |0       |`element`   |Text element to target. This element must have been created previously by [`scribble_draw()`](https://github.com/JujuAdams/scribble/wiki/scribble_draw)|
 |1       |`soundArray`|Array of sound assets that can be used for playback|
-|2       |`overlap`   |Amount of overlap between sound effect playback in milliseconds|
+|2       |`overlap`   |Amount of overlap between sound effect playback, in milliseconds|
 
 It's quite common in games with typewriter-style text animations to have a "mumble" or "gibberish" sound effect that plays whilst text is being revealed. This function allows you to define an array of sound effects that will be randomly played as text is revealed.
 
