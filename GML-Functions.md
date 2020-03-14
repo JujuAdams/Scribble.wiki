@@ -8,7 +8,7 @@
 
 - [`__scribble_config()`](https://github.com/JujuAdams/scribble/wiki/__scribble_config)
 - [`scribble_init(fontDirectory, defaultFont, autoScan)`](https://github.com/JujuAdams/scribble/wiki/scribble_init)
-- [`scribble_add_font(fontName, path)`](https://github.com/JujuAdams/scribble/wiki/scribble_add_font)
+- [`scribble_add_font(fontName, [path])`](https://github.com/JujuAdams/scribble/wiki/scribble_add_font)
 - [`scribble_add_spritefont(fontName, mapString, separation, [spaceWidth])`](https://github.com/JujuAdams/scribble/wiki/scribble_add_spritefont)
 - [`scribble_add_color(name, colour, [colourIsGameMakerBGR])`](https://github.com/JujuAdams/scribble/wiki/scribble_add_color)
 
