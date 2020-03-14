@@ -65,4 +65,5 @@
 - **+ scribble_flush(cacheGroup)**
 - scribble_set_glyph_property(fontName, character, property, value, [relative])
 - scribble_get_glyph_property(fontName, character, property)
-- scribble_add_shader_effect(name, index)
+- **+ scribble_shader_add_uniform(uniformName, structName)**
+- **scribble_shader_add_tag(tagName, index)**
