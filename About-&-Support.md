@@ -8,4 +8,4 @@ Scribble is built and maintained by [@jujuadams](https://twitter.com/jujuadams) 
 
 Many people have contributed to Scribble's development. They've reported bugs, provided feedback, and suggested features. Juju would like to thank glitchroy, Mark Turner, DragoniteSpam, sp202, Rob van Saaze, soVes, and @stoozey_ for their support.
 
-Scribble will never truly be finished because contributions and suggestions from new users are always welcome. Scribble wouldn't be the same without your input! Make a suggestion on the repo's [Issues page](https://github.com/JujuAdams/scribble/issues) if you'd like a feature to be added.
+Scribble will never truly be finished because contributions and suggestions from new users are always welcome. Scribble wouldn't be the same without [your](https://tenor.com/search/whos-awesome-gifs) input! Make a suggestion on the repo's [Issues page](https://github.com/JujuAdams/scribble/issues) if you'd like a feature to be added.
