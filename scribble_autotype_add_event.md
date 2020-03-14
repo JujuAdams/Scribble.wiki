@@ -20,7 +20,7 @@ Event scripts are executed with two arguments:
 |0       |`element`       |Text element that caused the script to be executed|
 |1       |`parameterArray`|An array of strings that contains the parameters defined in the text. See above|
 
-It is important to format your scripts
+Your script should be formatted such that they can unpack parameters from the provided array.
 
 &nbsp;
 
