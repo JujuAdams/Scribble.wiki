@@ -38,8 +38,7 @@
 
 - **+ global.scribble_state_struct**
 - **+ #macro scribble_state global.scribble_state_struct**
-- **+ #macro scribble_state_box_halign ((scribble_state).box_halign**
-_etc._
+- **+ #macro scribble_state_box_halign ((scribble_state).box_halign**<br>_etc._
 
 &nbsp;
 
