@@ -15,3 +15,7 @@ scribble_autotype_add_event("rumble", callbackRumble);
 element = scribble_draw("Here's some [rumble]screenshake!);
 scribble_autotype_fade_in(element, 0.5);
 ```
+And then in the Draw event we run:
+```
+scribble_draw(x, y, element);
+```
