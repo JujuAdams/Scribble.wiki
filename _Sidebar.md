@@ -1,6 +1,6 @@
 [Home](https://github.com/JujuAdams/scribble/wiki)
 
-[Home](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Home)
+[6.0.0 Preview](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Home)
 
 -----
 
