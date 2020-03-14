@@ -13,7 +13,7 @@ The value returned by this function is as follows:
 |`= 0`|No text is visible     |
 |`> 0`<br>`< 1`|Text is fading in. This value is the proportion of text that is visible e.g. `0.4` is 40% visibility|
 |`= 1`|Text is fully visible and the fade in animation has finished|
-|`> 1`<br>`< 2`|Text is fading out. 2 minus this value is the proportion of text that is visible e.g. `1.6` is 40% visibility (60% invisible)|
+|`> 1`<br>`< 2`|Text is fading out. 2 minus this value is the proportion of text that is visible e.g. `1.6` is 40% visibility|
 |`= 2`|No text is visible and the fade out animation has finished|
 
 If no autotype animation has been started, this function will return `1`.
