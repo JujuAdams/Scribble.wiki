@@ -11,7 +11,7 @@
 - scribble_add_font(fontName, [path])
 - scribble_add_spritefont(fontName, mapString, separation, [spaceWidth])
 - scribble_add_color(name, color, [colorIsGameMakerBGR])
-- **+ scribble_add_outline(sourceFontName, newName, outlineSize, [padding], [textureSize])**
+- **+ scribble_add_outline_font(sourceFontName, newName, outlineSize, [padding], [textureSize])**
 
 *Drawing*
 
