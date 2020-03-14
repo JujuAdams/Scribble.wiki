@@ -9,6 +9,15 @@
 
 Events are scripts that are executed during an [autotype fade in](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_fade_in) animation. As each character is revealed, Scribble will check if any events are present at that position in the text and, if so, Scribble will **immediately** execute that script. This can be used for many purposes including triggering sound effects, changing character portraits, starting movement of instances, starting weather effects, giving the player items, and so on.
 
+It is possible to send parameters into an executed script from your text. **Parameters passed into event scripts are only ever strings.** The syntax is similar to normal GameMaker functions; `[popup,0.1,0.2,hello world]` has three parameters: `0.1`, `0.2`, and `hello world`.
+
+Scripts themselves are executed with two arguments:
+
+|Argument|Name            |Purpose                                                               |
+|--------|----------------|----------------------------------------------------------------------|
+|0       |`element`       |Text element that caused the script to be executed|
+|1       |`parameterArray`|An array of parametrs that were defined in the formatting tag in the text. See above|
+
 Here's an example. Let's say we run this code in the Create event of an object:
 ```
 scribble_autotype_add_event("rumble", callbackRumble);
