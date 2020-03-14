@@ -1,5 +1,7 @@
 [Home](https://github.com/JujuAdams/scribble/wiki)
 
+[Home](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Home)
+
 -----
 
 [About & Support](https://github.com/JujuAdams/scribble/wiki/(5.4.3)-About-&-Support)
