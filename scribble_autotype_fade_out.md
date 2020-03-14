@@ -13,4 +13,4 @@ The `method` argument allows you to choose between two behaviours to fade out te
 
 How the text is revealed can be customised further by modifying the `smoothness` argument. A high value will cause text to be smoothly faded out whereas a smoothness of `0` will cause text to instantly pop onto the screen. For advanced users, custom shader code can be easily combined with the `smoothness` value to animate text as it fades out.
 
-Events will **not** be executed as text fades out.
+[Events](https://github.com/JujuAdams/scribble/wiki/scribble_autotype_add_event) will **not** be executed as text fades out.
