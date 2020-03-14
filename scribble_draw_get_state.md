@@ -1,4 +1,4 @@
-`scribble_draw_set_state(stateArray)`
+`scribble_draw_set_state()`
 
 **Returns:** Array that contains the current Scribble draw state
 
