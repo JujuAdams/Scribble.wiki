@@ -1,1 +1,1 @@
-[Home](https://github.com/JujuAdams/scribble/wiki/) | [About & Support](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-About-&-Support) | [Features](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Features) | [Setting Up](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Setting-Up) | [GML Functions](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-GML-Functions)
+[@jujuadams](https://www.jujuadams.com/)
