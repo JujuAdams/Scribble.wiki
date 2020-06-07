@@ -14,7 +14,7 @@
 
 ------
 
-[Configuration](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-__scribble_config)
+[Configuration](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Configuration)
 
 [scribble_draw()](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-scribble_draw)
 
