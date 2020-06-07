@@ -8,9 +8,9 @@
 
 [Setting Up](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Setting-Up)
 
-[Text Formatting](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Text-Formatting)
-
 [Coming from Native GM](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Coming-from-Native-GM)
+
+[Text Formatting](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Text-Formatting)
 
 ------
 
