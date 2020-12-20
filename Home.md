@@ -2,7 +2,7 @@
 
 <p align="center">v7.0.2</p>
 
-Scribble is a text renderer for GameMaker Studio 2 using modern techniques with a [rich set of features](Features) whilst maintaining high performance. This wiki will help you understand [Scribble's API](Function-Index) and allow you to get the most out of the library.
+Scribble is a text renderer for GameMaker Studio 2 using modern techniques with a [rich set of features](Features) whilst maintaining high performance. This wiki will help you understand [Scribble's API](scribble()-Methods) and allow you to get the most out of the library.
 
 If you're looking for documentation for previous versions (6.0 and 5.5), please head to the [old documentation](https://github.com/JujuAdams/ScribbleOldDocs/wiki/) repo.
 
