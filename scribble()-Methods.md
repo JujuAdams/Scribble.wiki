@@ -10,7 +10,7 @@ Don't worry about clearing up after yourself when you draw text - Scribble autom
 
 &nbsp;
 
-### `scribble([string], [uniqueID])`
+## `scribble([string], [uniqueID])`
 
 **Returns:** A text element that contains the string (a struct, an instance of `__scribble_class_element`)
 
