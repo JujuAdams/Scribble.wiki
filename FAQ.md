@@ -10,6 +10,12 @@ Anything that GameMaker natively supports, including spritefonts. Scribble addit
 
 &nbsp;
 
+### Who's using Scribble?
+
+Scribble is being used in [Shovel Knight Pocket Dungeon](https://yachtclubgames.com/shovel-knight-pocket-dungeon/), [Wally and the Fantastic Predators](https://store.steampowered.com/app/1077450/Wally_and_the_FANTASTIC_PREDATORS/), [Stargrove](https://twitter.com/FauxOperative), [Wizarducks](https://twitter.com/wizarducks1) and [many others](https://www.youtube.com/watch?v=KvakyfLhvfU). Scribble is tested in real life scenarios for commercial teams as well as hobbyists.
+
+&nbsp;
+
 ### I think you're missing a useful feature and I'd like you to implement it!
 
 Great! Please make a [feature request](https://github.com/JujuAdams/scribble/issues). Feature requests make Scribble a more fun tool to use and gives me something to think about when I'm bored on public transport.
