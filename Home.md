@@ -10,5 +10,5 @@ If you're looking for documentation for previous versions (6.0 and 5.5), please 
 
 |[![FAQ](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/faq.png)](FAQ)|[![Features](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/features.png)](Features)|[![Setting Up](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/setup.png)](Setting-Up)|[![GML Functions](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/code.png)](scribble()-Methods)|
 |----------------------|----------------------|----------------------|----------------------|
-|<p align="center">[FAQ](FAQ)</p>|<p align="center">[Features](Features)</p>|<p align="center">[Setting Up](Setting-Up)</p>|<p align="center">[`scribble()`](scribble()-Methods)</p>|
+|<p align="center">[FAQ](FAQ)</p>|<p align="center">[Features](Features)</p>|<p align="center">[Setting Up](Setting-Up)</p>|<p align="center">[Using `scribble()`](scribble()-Methods)</p>|
 |Commonly asked questions about Scribble| Synopsis of Scribble's features | Basic setup guide for new users | Every Scribble method and how to use them |
