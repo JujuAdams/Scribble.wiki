@@ -10,15 +10,15 @@ Anything that GameMaker natively supports, including spritefonts. Scribble addit
 
 &nbsp;
 
-### I found a bug, and it both scares and mildly annoys me. What is the best way to get the problem solved?
-
-Please make a [bug report](https://github.com/JujuAdams/scribble/issues). Juju checks GitHub every day and bug fixes usually go out a couple days after that. You can also grab me on the [Discord server](https://discord.gg/8krYCqr), but that's not a replacement for a nice clear bug report.
-
-&nbsp;
-
 ### I think you're missing a useful feature and I'd like you to implement it!
 
 Great! Please make a [feature request](https://github.com/JujuAdams/scribble/issues). Feature requests make Scribble a more fun tool to use and gives me something to think about when I'm bored on public transport.
+
+&nbsp;
+
+### I found a bug, and it both scares and mildly annoys me. What is the best way to get the problem solved?
+
+Please make a [bug report](https://github.com/JujuAdams/scribble/issues). Juju checks GitHub every day and bug fixes usually go out a couple days after that. You can also grab me on the [Discord server](https://discord.gg/8krYCqr), but that's not a replacement for a nice clear bug report.
 
 &nbsp;
 
