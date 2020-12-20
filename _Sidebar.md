@@ -1,23 +1,27 @@
-[Home](https://github.com/JujuAdams/scribble/wiki)
+[Home](Home)
 
 -----
 
-[About & Support](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-About-&-Support)
+[FAQ](FAQ)
 
-[Features](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Features)
+[Features](Features)
 
-[Setting Up](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Setting-Up)
+[Setting Up](Setting-Up)
 
-[Coming from Native GM](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Coming-from-Native-GM)
+[Coming from Native GM](Coming-from-Native-GM)
 
-[Text Formatting](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Text-Formatting)
+[Text Formatting](Text-Formatting)
+
+[MSDF Fonts](MSDF-Fonts)
 
 ------
 
-[Configuration](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Configuration)
+[Configuration](Functions-(Configuration))
 
-[scribble_draw()](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-scribble_draw)
+[`scribble()`](scribble()-Methods)
 
-[GML Functions](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-GML-Functions)
+[Font Setup](Functions-(Font-Setup))
 
-[Shader](https://github.com/JujuAdams/scribble/wiki/(6.0.0)-Shader)
+[Font Modification](Functions-(Font-Modification))
+
+[Miscellaneous Functions](Functions-(Miscellaneous))
