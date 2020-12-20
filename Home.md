@@ -1,4 +1,4 @@
-<h1 align="center">The Scribble Wiki</h1>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/logo.png" style="display:block; margin:auto; width:300px"></p>
 
 <p align="center">v7.0.2</p>
 
