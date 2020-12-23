@@ -6,6 +6,15 @@ scribble("This text is normal size. [scale,2]This text is twice as big.").draw(x
 
 This will draw a string with two differently sized substrings. Simple!
 
+Of course, because the `[` character is used to open a command tag, putting a single square bracket in a line will cause Scribble to try to interpret following characters as part of a command tag. If you want to include a `[` literal in your string then double up the character:
+
+```
+//This string will display as "Here's a square bracket [!"
+scribble("Here's a square bracket [[!");
+```
+
+You **don't** need to double up the closing bracket `]`.
+
 &nbsp;
 
 Scribble supports the following commands:
