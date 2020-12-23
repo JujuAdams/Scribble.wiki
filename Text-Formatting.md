@@ -13,7 +13,7 @@ Of course, because the `[` character is used to open a command tag, putting a si
 scribble("Here's a square bracket [[!");
 ```
 
-You **don't** need to double up the closing bracket `]`.
+You **don't** need to double up the closing bracket `]` to include one in your displayed text.
 
 &nbsp;
 
