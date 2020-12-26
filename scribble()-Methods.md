@@ -822,7 +822,7 @@ Sets the colour, alpha, and offset for a procedural MSDF shadow. Setting the alp
 |`colour`   |integer |Colour of the glyph's border, as a standard GameMaker 24-bit BGR format|
 |`thickness`|real    |Thickness of the border, in pixels                                     |
 
-Sets the colour and thickness for a procedural MSDF border. Setting the thickness to `0` will prevent the border from being drawn at all. If you find that your glyphs have filled (or partially filled) backgrounds, [regenerate your MSDF fonts](MSDF-Fonts) using a largerr `pxrange`.
+Sets the colour and thickness for a procedural MSDF border. Setting the thickness to `0` will prevent the border from being drawn at all. If you find that your glyphs have filled (or partially filled) backgrounds, [regenerate your MSDF fonts](MSDF-Fonts) using a larger `pxrange`.
 
 &nbsp;
 
