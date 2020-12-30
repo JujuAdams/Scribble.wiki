@@ -12,13 +12,13 @@ Anything that GameMaker natively supports, including spritefonts. Scribble addit
 
 ### How is Scribble licensed? Can I use it for commercial projects?
 
-[Scribble is released under the MIT license](https://github.com/JujuAdams/Scribble/blob/master/LICENSE). This means you can use it for whatever purpose you want, including commercial projects! It'd mean a lot to me if you'd drop my name in your credits (Juju Adams) and/or say thanks but you're under no obligation to do so.
+[Scribble is released under the MIT license](https://github.com/JujuAdams/Scribble/blob/master/LICENSE). This means you can use it for whatever purpose you want, including commercial projects. It'd mean a lot to me if you'd drop my name in your credits (Juju Adams) and/or say thanks but you're under no obligation to do so.
 
 &nbsp;
 
 ### What games are using Scribble?
 
-Scribble is being used in [Shovel Knight Pocket Dungeon](https://yachtclubgames.com/shovel-knight-pocket-dungeon/), [Wally and the Fantastic Predators](https://store.steampowered.com/app/1077450/Wally_and_the_FANTASTIC_PREDATORS/), [Stargrove](https://twitter.com/FauxOperative), [Wizarducks](https://twitter.com/wizarducks1) and [many others](https://www.youtube.com/watch?v=KvakyfLhvfU). Scribble is tested in real life scenarios for commercial teams as well as hobbyists.
+Scribble is being used in [Shovel Knight Pocket Dungeon](https://yachtclubgames.com/shovel-knight-pocket-dungeon/), [Wally and the Fantastic Predators](https://store.steampowered.com/app/1077450/Wally_and_the_FANTASTIC_PREDATORS/), [Stargrove](https://twitter.com/FauxOperative), [Wizarducks](https://twitter.com/wizarducks1) and [many others](https://www.youtube.com/watch?v=KvakyfLhvfU). Scribble gets a lot of real world testing!
 
 &nbsp;
 
