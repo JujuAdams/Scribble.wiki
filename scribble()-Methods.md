@@ -386,18 +386,6 @@ The `smoothness` argument offers some customisation for how text fades out. A hi
 
 &nbsp;
 
-### `.get_typewriter_state()`
-
-**Returns:** Real value indicating how many characters have been revealed in this text element
-
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
-
-Returns `0` if the typewriter is not enabled.
-
-&nbsp;
-
 ### `.typewriter_ease(easeMethod, dx, dy, xscale, yscale, rotation, alphaDuration)`
 
 **Returns**: The text element
