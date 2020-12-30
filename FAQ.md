@@ -6,7 +6,7 @@ Everything! ...apart from HTML5 due to [bugs in GameMaker's JavaScript runner](h
 
 ### What kinds of fonts can Scribble draw?
 
-Anything that GameMaker natively supports, including spritefonts. Scribble additionally supports [MSDF fonts](MSDF-Fonts) which are very useful for mobile games or any game which might have a wide variety of text sizes.
+Anything that GameMaker natively supports as a font resource, including spritefonts. Scribble additionally supports [MSDF fonts](MSDF-Fonts) which are very useful for mobile games or any game which might have a wide variety of text sizes. Scribble unfortunately doesn't (yet) support fonts added via `font_add()`.
 
 &nbsp;
 
