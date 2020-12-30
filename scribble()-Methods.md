@@ -425,7 +425,7 @@ Scribble offers the following easing functions for typewriter behaviour. These a
 
 ### `.get_typewriter_state()`
 
-**Returns:** Real value from 0 to 2 (inclusive) that represents what proportion of text is visible
+**Returns:** Real value from 0 to 2 (inclusive) that represents what proportion of text on the current page is visible
 
 |Name|Datatype|Purpose|
 |----|--------|-------|
