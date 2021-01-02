@@ -52,6 +52,7 @@ Text element methods are broken down into several categories. There's a lot here
     - [`.typewriter_reset()`](scribble()-Methods#typewriter_reset)
     - [`.typewriter_in(speed, smoothness)`](scribble()-Methods#typewriter_inspeed-smoothness)
     - [`.typewriter_out(speed, smoothness, [backwards])`](scribble()-Methods#typewriter_outspeed-smoothness-backwards)
+    - [`.typewriter_skip()`](scribble()-Methods#typewriter_skip)
     - [`.get_typewriter_pos()`](scribble()-Methods#get_typewriter_pos)
     - [`.typewriter_ease(easeMethod, dx, dy, xscale, yscale, rotation, alphaDuration)`](scribble()-Methods#typewriter_easeeasemethod-dx-dy-xscale-yscale-rotation-alphaduration)
     - [`.get_typewriter_state()`](scribble()-Methods#get_typewriter_state)
