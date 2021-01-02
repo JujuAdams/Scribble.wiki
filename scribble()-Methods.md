@@ -386,6 +386,16 @@ The `smoothness` argument offers some customisation for how text fades out. A hi
 
 &nbsp;
 
+### `.typewriter_skip()`
+
+**Returns**: The text element
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
+
+&nbsp;
+
 ### `.get_typewriter_pos()`
 
 **Returns**: Real, the position of the typewriter "head", corresponding to the most recent revealed glyph
