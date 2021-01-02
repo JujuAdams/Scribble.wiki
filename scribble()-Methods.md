@@ -530,7 +530,7 @@ It's quite common in games with typewriter-style text animations to have a sound
 |----------|--------|-------|
 |`function`|function|       |
 
-`.typewriter(function)` allows you to define a function that will be executed once per character as that character is revealed. The function is given two arguments: the text element that triggered the callback, and the position of the character that was just revealed.
+`.typewriter_function()` allows you to define a function that will be executed once per character as that character is revealed. The function is given two arguments: the text element that triggered the callback, and the position of the character that was just revealed.
 
 This function is perhaps best used in conjunction with the [`SCRIBBLE_CREATE_CHARACTER_ARRAY`](Functions-(Configuration)#__scribble_config_macros) macro.
 
