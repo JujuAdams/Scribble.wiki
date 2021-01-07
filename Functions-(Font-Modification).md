@@ -41,10 +41,10 @@ The destination font will be converted to a dictionary look-up. This may slightl
 |`fontName`  |string  |The target font, as a string |
 |`character` |string  |Target character, as a string|
 |`property`  |integer |Property to return, see below|
-|`value`     |integer |The value to set             |
+|`value`     |integer |The value to set (or add)    |
 |`[relative]`|boolean |Whether to add the new value to the existing value, or to overwrite the existing value. Defaults to `false`, overwriting the existing value|
 
-Fonts can often be tricky to render correctly, and this script allows you to change certain properties. Properties can be adjusted at any time, but existing/cached Scribble text elements will not be updated to match new properties.
+Fonts can often be tricky to render correctly, and this script allows you to change certain properties. Properties can be adjusted at any time, but existing and cached Scribble text elements will not be updated to match new properties.
 
 Three properties are available:
 
