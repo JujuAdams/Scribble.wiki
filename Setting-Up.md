@@ -53,7 +53,7 @@ Spritefonts work similarly to standard fonts and they are interchangeable when d
 
 1) Spritefonts use a sprite asset rather than a font asset
 2) Spritefonts do not require a .yy file to be added as an included file
-3) Spritefonts will not be found using [`scribble_font_add()`](Functions-(Font-Setup)#scribble_font_addfontname-yypath-texture) and must be added manually in code
+3) Spritefonts will not be found using [`scribble_font_add_all()`](https://github.com/JujuAdams/Scribble/wiki/Functions-(Font-Setup)#scribble_font_add_all) and must be added manually in code
 4) Use [`scribble_font_add_from_sprite()`](Functions-(Font-Setup)#scribble_font_add_from_spritefontname-mapstring-separation-spacewidth-proportional)
 5) The sprite's collision mask mode must be set to **Automatic**
 6) The sprite's collision mask type must be set to **Precise Per Frame (Slow)**
