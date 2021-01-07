@@ -71,4 +71,4 @@ scribble_font_add_from_sprite("fnt_score", "abcdefghijklmnopqrstuvwxyz", 0);
 
 ## How do I use MSDF fonts?
 
-[MSDF fonts](MSDF-Fonts) are an alternate way to draw text in a way that improves how text looks when it's scaled. This not only reduceds texture page usage but it's very helpful when drawing text on mobile devices. Scribble's implementation of MSDF fonts also supports borders and drop shadows. MSDF fonts are useful but relatively complex; please read the dedicated [MSDF font page](MSDF-Fonts) for more information.
+[MSDF fonts](MSDF-Fonts) are an alternate way to draw text in a way that improves how text looks when it's scaled. This not only reduces texture page usage but it's very helpful when drawing text on mobile devices. Scribble's implementation of MSDF fonts also supports borders and drop shadows. MSDF fonts are useful but relatively complex; please read the dedicated [MSDF font page](MSDF-Fonts) for more information.
