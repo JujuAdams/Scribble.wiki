@@ -32,6 +32,23 @@ The destination font will be converted to a dictionary look-up. This may slightl
 
 &nbsp;
 
+
+### `scribble_font_scale(fontName, xscale, yscale)`
+
+**Returns:** N/A (`undefined`)
+
+|Name      |Datatype|Purpose                                |
+|----------|--------|---------------------------------------|
+|`fontName`|string  |Name of the font to modify, as a string|
+|`xscale`  |number  |Scaling factor for the x-axis          |
+|`yscale`  |number  |Scaling factor for the y-axis          |
+
+Scales every glyph in a font (including the space character) by the given factors. This directly modifies glyph properties for the font. Existing text elements that use the targetted font will not be immediately updated - you will need to recache those text elements. As a result, this function is intended to be used at the start of the game and not during operation.
+
+&nbsp;
+
+&nbsp;
+
 ### `scribble_glyph_set(fontName, character, property, value, [relative])`
 
 **Returns:** N/A (`undefined`)
