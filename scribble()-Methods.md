@@ -107,7 +107,7 @@ Text element methods are broken down into several categories. There's a lot here
 
 ### `.draw(x, y)`
 
-**Returns**: The text element
+**Returns**: N/A (`undefined`)
 
 |Name|Datatype|Purpose                          |
 |----|--------|---------------------------------|
