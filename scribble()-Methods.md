@@ -859,7 +859,7 @@ Changes the softness/hardness of the MSDF font outline. You may find you have to
 
 ### `.build(freeze)`
 
-**Returns**: The text element
+**Returns**: N/A (`undefined`)
 
 |Name    |Datatype|Purpose                                   |
 |--------|--------|------------------------------------------|
@@ -867,11 +867,18 @@ Changes the softness/hardness of the MSDF font outline. You may find you have to
 
 Forces Scribble to build the text model for this text element. You should call this function if you're pre-caching text elements e.g. during a loading screen. Freezing vertex buffers will speed up rendering considerably but has a large up-front cost (Scribble generally defaults to **not** freezing vertex buffers to prevent hiccups when rendering text).
 
+As this function returns `undefined`, the intended use of this function is:
+
+```
+element = scribble("Example test").wrap(200); //Create a new text element, and wrap it to maximum 200px wide
+element.build(true); //Now build the text element
+```
+
 &nbsp;
 
 ### `.flush()`
 
-**Returns**: The text element
+**Returns**: N/A (`undefined`)
 
 |Name|Datatype|Purpose|
 |----|--------|-------|
