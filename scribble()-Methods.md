@@ -870,8 +870,12 @@ Forces Scribble to build the text model for this text element. You should call t
 As this function returns `undefined`, the intended use of this function is:
 
 ```
+///Create
 element = scribble("Example test").wrap(200); //Create a new text element, and wrap it to maximum 200px wide
 element.build(true); //Now build the text element
+
+///Draw
+element.draw(x, y);
 ```
 
 &nbsp;
