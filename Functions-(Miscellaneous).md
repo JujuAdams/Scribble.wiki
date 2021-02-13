@@ -55,11 +55,11 @@ The object will draw the text `Here's some rumble!`, slowly revealling the text 
 /// @param element
 /// @param parameterArray
 
-var _element = argument0; //Not used but good practice to label it
-var _parameter_array = argument1;
-
-var _amount = real(_parameter_array[0]);
-gamepad_set_vibration(global.current_gamepad, _amount, _amount);
+function callbackRumble(_element, _parameter_array)
+{
+    var _amount = real(_parameter_array[0]);
+    gamepad_set_vibration(global.current_gamepad, _amount, _amount);
+}
 ```
 
 Here, `callbackRumble()` will fetch the parameter from the array and use it to vibrate the player's gamepad. Given that the formatting tag was `[rumble,0.2]`, the function `gamepad_set_vibration()` will be given `0.2` as its input value.
