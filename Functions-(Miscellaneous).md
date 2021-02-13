@@ -46,7 +46,7 @@ element.typewriter_in(0.5, 0);
 ```
 And then in the Draw event we run:
 ```
-scribble_draw(x, y, element);
+element.draw(x, y);
 ```
 The object will draw the text `Here's some rumble!`, slowly revealling the text character by character. When the `e` of the word `some` is displayed, Scribble will automatically call the script `callbackRumble()`.
 
