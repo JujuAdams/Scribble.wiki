@@ -934,6 +934,8 @@ scribble("This text is red and will be wrapped inside a box that's 150px wide.")
 
 Replaces the string in an existing text element whilst maintaining the animation, typewriter, and page state. This function may cause a recaching of the underlying text model so should be used sparingly.
 
+**N.B.** `.overwrite()` should **never** be called in a template as this will cause undefined behaviour.
+
 &nbsp;
 
 ### `.fog(colour, alpha)`
