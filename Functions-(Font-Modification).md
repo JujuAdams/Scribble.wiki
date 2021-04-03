@@ -139,3 +139,16 @@ Three properties are available:
 |`[surfaceSize]`  |integer |Size of the surface to use. Defaults to 2048x2048                                  |
 
 `scribble_bake_shader()` creates a new font using a source font. The source font is passed through the given shader, character by character, using the parameters provided.
+
+&nbsp;
+
+&nbsp;
+
+### `scribble_font_has_character(fontName, character)`
+
+**Returns:** Boolean, indicating whether the given character is found in the font
+
+|Name       |Datatype|Purpose                           |
+|-----------|--------|----------------------------------|
+|`fontName` |string  |Name of the font to target        |
+|`character`|string  |Character to test for, as a string|
