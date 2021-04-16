@@ -902,13 +902,14 @@ Forces Scribble to remove this text element from the internal cache, invalidatin
 
 &nbsp;
 
-### `.template(function)`
+### `.template(function, [executeOnlyOnChange])`
 
 **Returns**: The text element
 
-|Name      |Datatype                       |Purpose|
-|----------|-------------------------------|-------|
-|`function`|function, or array of functions|       |
+|Name                   |Datatype                       |Purpose                                                                             |
+|-----------------------|-------------------------------|------------------------------------------------------------------------------------|
+|`function`             |function, or array of functions|Function to execute to set Scribble behaviour for this text element                 |
+|`[executeOnlyOnChange]`|boolean                        |Whether to only execute the template function if it has changed. Defaults to `false`|
 
 Executes a function in the scope of this text element. If that function contains method calls then the methods will be applied to this text element. For example:
 
