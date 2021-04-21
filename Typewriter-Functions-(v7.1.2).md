@@ -1,3 +1,10 @@
+This page contains details functions that were deprecated in version 7.2.0. **Please use the [typist](scribble_typist) functions for typewriter behaviour.**
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
 
 ### `.typewriter_off()`
 
