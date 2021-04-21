@@ -1,4 +1,4 @@
-## `scribble([string], [uniqueID])`
+## `scribble_typist()`
 
 **Returns:** Struct, an instance of `__scribble_class_typist`
 
