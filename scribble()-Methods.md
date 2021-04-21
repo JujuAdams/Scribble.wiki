@@ -174,7 +174,7 @@ This function is intended for quick and easy text reveal. This is done without e
 
 ### `.reveal_get()`
 
-**Returns**: Integer, the number of characters revealled (as set by [`.reveal()`](scribble#revealcount)
+**Returns**: Integer, the number of characters revealled (as set by [`.reveal()`](scribble()-Methods#revealcount)
 
 |Name|Datatype|Purpose|
 |----|--------|-------|
