@@ -902,6 +902,28 @@ Forces Scribble to remove this text element from the internal cache, invalidatin
 
 &nbsp;
 
+### `.reveal(count)`
+
+**Returns**: The text element
+
+|Name   |Datatype|Purpose                                          |
+|-------|--------|-------------------------------------------------|
+|`count`|number  |Number of characters to reveal (including spaces)|
+
+This function is intended for quick and easy text reveal. This is done with out easing or any particular easing animation, nor will any events execute when using `.reveal()`. In order to access these features, you'll need to use the [typist](scribble_typist) feature. Using a [typist](scribble_typist) will overwrite any value set by `.reveal()`.
+
+&nbsp;
+
+### `.reveal_get()`
+
+**Returns**: Integer, the number of characters revealled (as set by [`.reveal()`](scribble#revealcount)
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
+
+nbsp;
+
 ### `.template(function, [executeOnlyOnChange])`
 
 **Returns**: The text element
