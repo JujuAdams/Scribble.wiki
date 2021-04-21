@@ -35,6 +35,8 @@ Text element methods are broken down into several categories. There's a lot here
     - [`.starting_format(fontName, colour)` *regenerator*](scribble()-Methods#starting_formatfontname-colour-regenerator)
     - [`.align(halign, valign)` *regenerator*](scribble()-Methods#alignhalign-valign-regenerator)
     - [`.blend(colour, alpha)`](scribble()-Methods#blendcolour-alpha)
+	- [`.reveal(count)`](scribble()-Methods#revealcount)
+	- [`.reveal_get()`](scribble()-Methods#reveal_get)
 2. [**Shape, Wrapping, and Positioning**](scribble()-Methods#shape-wrapping-and-positioning)
     - [`.origin(x, y)`](scribble()-Methods#originx-y)
     - [`.transform(xscale, yscale, angle)`](scribble()-Methods#transformxscale-yscale-angle)
@@ -88,8 +90,6 @@ Text element methods are broken down into several categories. There's a lot here
     - [`.build(freeze)`](scribble()-Methods#buildfreeze)
     - [`.flush()`](scribble()-Methods#flush)
 9. [**Miscellaneous**](scribble()-Methods#miscellaneous)
-	- [`.reveal(count)`](scribble()-Methods#revealcount)
-	- [`.reveal_get()`](scribble()-Methods#reveal_get)
 	- [`.events_get(position)`](scribble()-Methods#events_getposition)
     - [`.template(function, [executeOnlyOnChange])`](scribble()-Methods#templatefunction-executeonlyonchange)
     - [`.overwrite(string)` *regenerator*](scribble()-Methods#overwritestring-regenerator)
@@ -157,6 +157,28 @@ Sets the starting horizontal and vertical alignment for your text. You can chang
 |`alpha` |real    |Alpha used when drawing text, 0 being fully transparent and 1 being fully opaque|
 
 Sets the blend colour/alpha, which is applied at the end of the drawing pipeline. This is a little different to the interaction between [`draw_set_color()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/draw_set_colour.html) and [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/). Scribble's blend colour is instead similar to [`draw_sprite_ext()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/sprites_and_tiles/draw_sprite_ext.html)'s behaviour: The blend colour/alpha is applied multiplicatively with the source colour, in this case the source colour is whatever colour has been set using formatting tags in the input text string.
+
+&nbsp;
+
+### `.reveal(count)`
+
+**Returns**: The text element
+
+|Name   |Datatype|Purpose                                          |
+|-------|--------|-------------------------------------------------|
+|`count`|number  |Number of characters to reveal (including spaces)|
+
+This function is intended for quick and easy text reveal. This is done without easing or any particular easing animation, nor will any events execute when using `.reveal()`. In order to access these features, you'll need to use the [typist](scribble_typist) feature. Using a [typist](scribble_typist) will overwrite any value set by `.reveal()`.
+
+&nbsp;
+
+### `.reveal_get()`
+
+**Returns**: Integer, the number of characters revealled (as set by [`.reveal()`](scribble#revealcount)
+
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -902,28 +924,6 @@ Forces Scribble to remove this text element from the internal cache, invalidatin
 ## Miscellaneous
 
 [Previous section](scribble()-Methods#cache-management)
-
-&nbsp;
-
-### `.reveal(count)`
-
-**Returns**: The text element
-
-|Name   |Datatype|Purpose                                          |
-|-------|--------|-------------------------------------------------|
-|`count`|number  |Number of characters to reveal (including spaces)|
-
-This function is intended for quick and easy text reveal. This is done with out easing or any particular easing animation, nor will any events execute when using `.reveal()`. In order to access these features, you'll need to use the [typist](scribble_typist) feature. Using a [typist](scribble_typist) will overwrite any value set by `.reveal()`.
-
-&nbsp;
-
-### `.reveal_get()`
-
-**Returns**: Integer, the number of characters revealled (as set by [`.reveal()`](scribble#revealcount)
-
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
 
 &nbsp;
 
