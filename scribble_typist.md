@@ -170,7 +170,7 @@ Pauses the typewriter effect.
 |----|--------|-------|
 |None|        |       |
 
-Unpauses the typewriter effect. This is helpful when combined with the [`[pause]` command tag](Text-Formatting) and [`.get_typewriter_paused()`](scribble()-Methods#get_typewriter_paused).
+Unpauses the typewriter effect. This is helpful when combined with the [`[pause]` command tag](Text-Formatting) and [`.get_paused()`](scribble_typist#get_paused).
 
 &nbsp;
 
