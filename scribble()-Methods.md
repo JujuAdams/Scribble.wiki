@@ -88,6 +88,9 @@ Text element methods are broken down into several categories. There's a lot here
     - [`.build(freeze)`](scribble()-Methods#buildfreeze)
     - [`.flush()`](scribble()-Methods#flush)
 9. [**Miscellaneous**](scribble()-Methods#miscellaneous)
+	- [`.reveal(count)`](scribble()-Methods#revealcount)
+	- [`.reveal_get()`](scribble()-Methods#reveal_get)
+	- [`.events_get()`](scribble()-Methods#events_getposition)
     - [`.template(function, [executeOnlyOnChange])`](scribble()-Methods#templatefunction-executeonlyonchange)
     - [`.overwrite(string)` *regenerator*](scribble()-Methods#overwritestring-regenerator)
     - [`.fog(colour, alpha)`](scribble()-Methods#fogcolour-alpha)
@@ -922,7 +925,29 @@ This function is intended for quick and easy text reveal. This is done with out 
 |----|--------|-------|
 |None|        |       |
 
-nbsp;
+&nbsp;
+
+### `.events_get(position)`
+
+**Returns**: Array of structs, see below
+
+|Name      |Datatype|Purpose                               |
+|----------|--------|--------------------------------------|
+|`position`|integer |Character position to check for events|
+
+`.events_get()` returns an array of structs, with each struct being an instance of the `__scribble_class_event` constructor. Each struct contains three member variables:
+
+|Member Variable|Datatype|Purpose                                                                                                              |
+|---------------|--------|---------------------------------------------------------------------------------------------------------------------|
+|`position`     |integer |Character position that the event was found at                                                                       |
+|`name`         |string  |Name of the event (e.g. `"[testTag,a,b,42]"` will have a `.name` of `"testTag"`)                                     |
+|`data`         |array   |Array of **string** containing data found in tag (e.g. `"[testTag,a,b,42]"` will have a `.data` of `["a", "b", "42"]`|
+
+**N.B.** Event positions are 0-indexed such that an event at the very start of a string, before any characters, will have a position of `0`. An event immediately after the first character will have a position of `1`.
+
+It is not recommended that you use this function unless you want to write your own typewriter system. Instead, please use the [typist](scribble_typist) feature instead.
+
+&nbsp;
 
 ### `.template(function, [executeOnlyOnChange])`
 
