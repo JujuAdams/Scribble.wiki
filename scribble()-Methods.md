@@ -35,8 +35,6 @@ Text element methods are broken down into several categories. There's a lot here
     - [`.starting_format(fontName, colour)` *regenerator*](scribble()-Methods#starting_formatfontname-colour-regenerator)
     - [`.align(halign, valign)` *regenerator*](scribble()-Methods#alignhalign-valign-regenerator)
     - [`.blend(colour, alpha)`](scribble()-Methods#blendcolour-alpha)
-	- [`.reveal(count)`](scribble()-Methods#revealcount)
-	- [`.reveal_get()`](scribble()-Methods#reveal_get)
 2. [**Shape, Wrapping, and Positioning**](scribble()-Methods#shape-wrapping-and-positioning)
     - [`.origin(x, y)`](scribble()-Methods#originx-y)
     - [`.transform(xscale, yscale, angle)`](scribble()-Methods#transformxscale-yscale-angle)
@@ -157,28 +155,6 @@ Sets the starting horizontal and vertical alignment for your text. You can chang
 |`alpha` |real    |Alpha used when drawing text, 0 being fully transparent and 1 being fully opaque|
 
 Sets the blend colour/alpha, which is applied at the end of the drawing pipeline. This is a little different to the interaction between [`draw_set_color()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/colour/draw_set_colour.html) and [`draw_text()` functions](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/text/). Scribble's blend colour is instead similar to [`draw_sprite_ext()`](https://docs2.yoyogames.com/source/_build/3_scripting/4_gml_reference/drawing/sprites_and_tiles/draw_sprite_ext.html)'s behaviour: The blend colour/alpha is applied multiplicatively with the source colour, in this case the source colour is whatever colour has been set using formatting tags in the input text string.
-
-&nbsp;
-
-### `.reveal(count)`
-
-**Returns**: The text element
-
-|Name   |Datatype|Purpose                                          |
-|-------|--------|-------------------------------------------------|
-|`count`|number  |Number of characters to reveal (including spaces)|
-
-This function is intended for quick and easy text reveal. This is done without easing or any particular easing animation, nor will any events execute when using `.reveal()`. In order to access these features, you'll need to use the [typist](scribble_typist) feature. Using a [typist](scribble_typist) will overwrite any value set by `.reveal()`.
-
-&nbsp;
-
-### `.reveal_get()`
-
-**Returns**: Integer, the number of characters revealled (as set by [`.reveal()`](scribble()-Methods#revealcount)
-
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
 
 &nbsp;
 
@@ -924,28 +900,6 @@ Forces Scribble to remove this text element from the internal cache, invalidatin
 ## Miscellaneous
 
 [Previous section](scribble()-Methods#cache-management)
-
-&nbsp;
-
-### `.events_get(position)`
-
-**Returns**: Array of structs, see below
-
-|Name      |Datatype|Purpose                               |
-|----------|--------|--------------------------------------|
-|`position`|integer |Character position to check for events|
-
-`.events_get()` returns an array of structs, with each struct being an instance of the `__scribble_class_event` constructor. Each struct contains three member variables:
-
-|Member Variable|Datatype|Purpose                                                                                                               |
-|---------------|--------|----------------------------------------------------------------------------------------------------------------------|
-|`position`     |integer |Character position that the event was found at                                                                        |
-|`name`         |string  |Name of the event (e.g. `"[testTag,a,b,42]"` will have a `.name` of `"testTag"`)                                      |
-|`data`         |array   |Array of **strings** containing data found in tag (e.g. `"[testTag,a,b,42]"` will have a `.data` of `["a", "b", "42"]`|
-
-**N.B.** Event positions are 0-indexed such that an event at the very start of a string, before any characters, will have a position of `0`. An event immediately after the first character will have a position of `1`.
-
-It is not recommended that you use this function unless you want to write your own typewriter system. Instead, please use the [typist](scribble_typist) feature.
 
 &nbsp;
 
