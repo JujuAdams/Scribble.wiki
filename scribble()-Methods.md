@@ -945,7 +945,7 @@ Forces Scribble to remove this text element from the internal cache, invalidatin
 
 **N.B.** Event positions are 0-indexed such that an event at the very start of a string, before any characters, will have a position of `0`. An event immediately after the first character will have a position of `1`.
 
-It is not recommended that you use this function unless you want to write your own typewriter system. Instead, please use the [typist](scribble_typist) feature instead.
+It is not recommended that you use this function unless you want to write your own typewriter system. Instead, please use the [typist](scribble_typist) feature.
 
 &nbsp;
 
