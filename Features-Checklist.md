@@ -1,3 +1,23 @@
+## New
+
+- Ligatures
+- Glyph pair kerning
+- Lobanov wrapping
+- Ignore certain characters for typewriter character sounds
+- Command tag macros
+- Method to set event function execution scope
+- Function evaluation command tag
+- Variable insertion command tag
+- Scale-to-box
+- Improve fit-to-box
+- Faster stripped-back parser
+- Justified text alignment
+- Word index tracking
+- Typewriter bounding box getter
+- Text-for-current-page getter
+
+&nbsp;
+
 ## Text Formating
 
 - Reset formatting
@@ -14,7 +34,6 @@
 - Vertical font alignment
 - "Pin" horizontal alignment
 - Horizontal justification
-- Lobanov wrapping
 - Typewriter events
 - Typewriter delay, pause, delay, speed
 - Glyph scale and scale stacking
