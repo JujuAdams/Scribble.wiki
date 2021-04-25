@@ -22,8 +22,8 @@
 
 ## Text Formating
 
-- Reset formatting
-- Manual page break
+- ~~Reset formatting~~
+- ~~Manual page break~~
 - Font setting/resetting
 - Non-breaking space tag
 - Named colours
