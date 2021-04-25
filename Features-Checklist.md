@@ -47,11 +47,15 @@
     - Outline baking
     - Border baking
 
+&nbsp;
+
 ## Miscellaneous
 
 - Garbage collector inc. "flush everything"
 - Character delay
 - Dual character delay
+
+&nbsp;
 
 ## Configuration
 
@@ -72,5 +76,6 @@
 - Default unique ID
 - Verbose option
 - Bezier curve accuracy
+- Newline left space trim
 - Fit-to-box iterations
 - Command tag open/close/argument symbols
