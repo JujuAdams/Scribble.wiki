@@ -32,6 +32,43 @@
 
 &nbsp;
 
+## `scribble()` Methods
+
+- Basics
+    - Starting format
+    - Starting alignment
+    - Starting colour
+    - Blend
+    - Text reveal
+- Shape, Wrapping, and Positioning
+    - Origin-setting
+    - Transform (pre + post?)
+    - Wrapping inc. pagination and character wrap
+    - Fit to box
+    - Scale to box
+    - Line height setter
+    - Bezier curve
+- Pages
+    - Setting/getting
+- Getters
+    - Bounding box getter
+    - Width/height getter
+    - Is-wrapped getter
+    - Line counter inc. per page
+- Animation
+    - ...
+- Cache manager
+    - Build inc. freeze
+    - Flush
+- Miscellaneous
+    - Events getter
+    - Template execution
+    - String overwrite
+    - Fog
+    - Ignore command tags
+
+&nbsp;
+
 ## Fonts
 
 - Standard fonts
@@ -39,6 +76,7 @@
 - MSDF fonts
     - Border thickness and colour
     - Drop shadow
+    - Feather size
 - Font modification
     - Style families
     - Font combination
