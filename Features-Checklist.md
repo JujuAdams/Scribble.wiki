@@ -104,6 +104,8 @@
 - Function execution per character
 - Manual association inc. getter
 
+&nbsp;
+
 ## Fonts
 
 - Standard fonts
