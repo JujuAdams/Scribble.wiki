@@ -29,3 +29,48 @@
     - Blink
     - Rainbow
     - Colour cycle
+
+&nbsp;
+
+## Fonts
+
+- Standard fonts
+- Sprite fonts inc. custom mappings
+- MSDF fonts
+    - Border thickness and colour
+    - Drop shadow
+- Font modification
+    - Style families
+    - Font combination
+    - Font scale
+    - Glyph property setting/getting
+    - Outline baking
+    - Border baking
+
+## Miscellaneous
+
+- Garbage collector inc. "flush everything"
+- Character delay
+- Dual character delay
+
+## Configuration
+
+- Hash to newline conversion
+- Escaped newline conversion
+- Sprite colorization toggle
+- Sprite origin inclusion/exclusion
+- Spritefont left alignment
+- Missing character stand-in
+- BGR/RGB toggle
+- Default sprite animation speed
+- Default delay duration
+- Included Files subdirectory
+- Box alignment per page/per element
+- Fix for time wrapping on low accuracy GPUs
+- Tick size control
+- Slant amount
+- Default unique ID
+- Verbose option
+- Bezier curve accuracy
+- Fit-to-box iterations
+- Command tag open/close/argument symbols
