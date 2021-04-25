@@ -54,6 +54,8 @@
 - Garbage collector inc. "flush everything"
 - Character delay
 - Dual character delay
+- Custom colour definitions
+- Default template definition
 
 &nbsp;
 
