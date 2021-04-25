@@ -1,3 +1,7 @@
+**This documentation is for version 7.2.0 and above. `.typewriter*()` are not included on this page. Please see [Typewriter Functions (v7.1.2)](Typewriter-Functions-(v7.1.2)) for legacy typewriter documentation.**
+
+&nbsp;
+
 `scribble()` is the heart of Scribble and is responsible for managing the underlying systems.
 
 When you call `scribble()`, the function searches Scribble's internal cache and will return the text element that matches the string you gave the function (and also matches the unique ID too, if you specified one). If the cache doesn't contain a matching string then a new text element is created and returned instead.
