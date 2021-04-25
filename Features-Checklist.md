@@ -1,4 +1,4 @@
-### Text Formating
+## Text Formating
 
 - Reset formatting
 - Manual page break
