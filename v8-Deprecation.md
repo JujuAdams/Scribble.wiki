@@ -1,0 +1,2 @@
+- `[]` deprecated in favour of `[/]`
+- Default `SCRIBBLE_BOX_ALIGN_TO_PAGE` to `true`
