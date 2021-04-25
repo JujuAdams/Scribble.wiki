@@ -43,7 +43,6 @@ This script holds a number of macros that customise the behaviour of Scribble. `
 |`SCRIBBLE_COMMAND_TAG_OPEN`            |`ord("[")`   |Character used to open a command tag. First 127 ASCII chars only                                                                                                                           |
 |`SCRIBBLE_COMMAND_TAG_CLOSE`           |`ord("]")`   |Character used to close a command tag. First 127 ASCII chars only                                                                                                                          |
 |`SCRIBBLE_COMMAND_TAG_ARGUMENT`        |`ord(",")`   |Character used to delimit a command parameter inside a command tag. First 127 ASCII chars only                                                                                             |
-|`SCRIBBLE_CACHE_COLLECT_FREQ`          |`1000`       |How often to force `gc_collect()` (in milliseconds). This is essential as it works around a bug in GMS2.3.1. If you'd like to run `gc_collect()` yourself, set this macro to less than zero|
 
 &nbsp;
 
