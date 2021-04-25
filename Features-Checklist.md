@@ -16,6 +16,7 @@
 - Word index tracking
 - Typewriter bounding box getter
 - Text-for-current-page getter
+- Drop shadow baking shader
 
 &nbsp;
 
