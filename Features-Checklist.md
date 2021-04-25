@@ -1,5 +1,6 @@
 ## New
 
+- Throw error when passing a text element into `.draw()`
 - Ligatures
 - Glyph pair kerning
 - Lobanov wrapping
