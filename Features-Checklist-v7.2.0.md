@@ -24,13 +24,13 @@
 
 - ~~Reset formatting~~
 - ~~Manual page break~~
-- Font setting/resetting
+- ~~Font setting/resetting~~
 - Non-breaking space tag
 - Named colours
 - Hexcode colours
 - Decimal colours
-- Sprite insertion (inc. image + speed control)
-- Surface insertion
+- ~~Sprite insertion (inc. image + speed control)~~
+- ~~Surface insertion~~
 - Sound playback
 - Horizontal font alignment (inc. newlines when swapping alignment in the middle of a string)
 - Vertical font alignment
