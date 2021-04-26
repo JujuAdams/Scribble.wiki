@@ -38,7 +38,7 @@
 - Horizontal justification
 - Typewriter events
 - Typewriter delay, pause, delay, speed
-- Glyph scale and scale stacking
+- ~~Glyph scale and scale stacking~~
 - Glyph slant
 - Animated effects:
     - Wave
