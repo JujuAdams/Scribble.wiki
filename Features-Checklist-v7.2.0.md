@@ -26,9 +26,9 @@
 - ~~Manual page break~~
 - ~~Font setting/resetting~~
 - Non-breaking space tag
-- Named colours
-- Hexcode colours
-- Decimal colours
+- ~~Named colours~~
+- ~~Hexcode colours~~
+- ~~Decimal colours~~
 - ~~Sprite insertion (inc. image + speed control)~~
 - ~~Surface insertion~~
 - Sound playback
@@ -39,7 +39,7 @@
 - Typewriter events
 - Typewriter delay, pause, delay, speed
 - ~~Glyph scale and scale stacking~~
-- Glyph slant
+- ~~Glyph slant~~
 - Animated effects:
     - Wave
     - Shake
