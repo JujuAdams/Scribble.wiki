@@ -41,16 +41,16 @@
 - Typewriter delay, pause, delay, speed
 - ~~Glyph scale and scale stacking~~
 - ~~Glyph slant~~
-- Animated effects:
-    - Wave
-    - Shake
-    - Wobble
-    - Pulse
-    - Wheel
-    - Jitter
-    - Blink
-    - Rainbow
-    - Colour cycle
+- ~~Animated effects:~~
+    - ~~Wave~~
+    - ~~Shake~~
+    - ~~Wobble~~
+    - ~~Pulse~~
+    - ~~Wheel~~
+    - ~~Jitter~~
+    - ~~Blink~~
+    - ~~Rainbow~~
+    - ~~Colour cycle~~
 
 &nbsp;
 
