@@ -17,6 +17,7 @@
 - Typewriter bounding box getter
 - Text-for-current-page getter
 - Drop shadow baking shader
+- Add `fa_justify` to documentation
 
 &nbsp;
 
@@ -31,11 +32,11 @@
 - ~~Decimal colours~~
 - ~~Sprite insertion (inc. image + speed control)~~
 - ~~Surface insertion~~
-- Sound playback
-- Horizontal font alignment (inc. newlines when swapping alignment in the middle of a string)
-- Vertical font alignment
-- "Pin" horizontal alignment
-- Horizontal justification
+- ~~Sound playback~~
+- ~~Horizontal font alignment (inc. newlines when swapping alignment in the middle of a string)~~
+- ~~Vertical font alignment~~
+- ~~"Pin" horizontal alignment~~
+- ~~Horizontal justification~~
 - Typewriter events
 - Typewriter delay, pause, delay, speed
 - ~~Glyph scale and scale stacking~~
