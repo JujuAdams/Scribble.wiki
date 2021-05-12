@@ -17,12 +17,20 @@ You **don't** need to double up the closing bracket `]` to include one in your d
 
 &nbsp;
 
+**Please note** that text alignment follows the following rules:
+
+1. In-line vertical alignment affects the entire textbox and cannot be changed midway through text display
+2. Changing horizontal alignment in the middle of a line of text will add a line break
+3. Native GameMaker font alignment options (`fa_left`, `fa_center`, `fa_right`) are not intended to be used in conjunction with Scribble's own custom alignment options (`pin_left`, `pin_center`, `pin_right`)
+
+&nbsp;
+
 Scribble supports the following commands:
 
 |Formatting tag                       |Behaviour                                                                                                                                                                                                           |
 |-------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |`[/]`                                |Reset formatting to defaults                                                                                                                                                                                        |
-|`[]`                                 |**DEPRECATED** - Reset formatting to defaults, but please use the above command tag instead                                                                                                                                                                                        |
+|`[]`                                 |**DEPRECATED** - Reset formatting to defaults, but please use the above command tag instead                                                                                                                         |
 |`[/page]`                            |Manual page break                                                                                                                                                                                                   |
 |`[<name of font>]`                   |Set font                                                                                                                                                                                                            |
 |`[/font]` `[/f]`                     |Reset font                                                                                                                                                                                                          |
@@ -39,15 +47,15 @@ Scribble supports the following commands:
 |`[surface,<surfaceID>]`              |Insert surface with the associated index                                                                                                                                                                            |
 |`[<name of sound>]`                  |Insert sound playback event. Sounds will only be played when using Scribble's typewriter feature                                                                                                                    |
 |**Alignment**                        |                                                                                                                                                                                                                    |
-|`[fa_left]`                          |Horizontally align this line of text to the left of the [`.draw()`](scribble()-Methods#drawx-y) coordinate<br>*This will insert a line break if used in the middle of a line of text*                               |
-|`[fa_center]` `[fa_centre]`          |Horizontally align this line of text centrally at the [`.draw()`](scribble()-Methods#drawx-y) coordinate<br>*This will insert a line break if used in the middle of a line of text*                                 |
-|`[fa_right]`                         |Horizontally align this line of text to the right of the [`.draw()`](scribble()-Methods#drawx-y) coordinate<br>*This will insert a line break if used in the middle of a line of text*                              |
-|`[fa_top]`                           |Vertically align **all text** to the top of the [`.draw()`](scribble()-Methods#drawx-y) coordinate<br>*Vertical alignment can only be set once in a string*                                                         |
-|`[fa_middle]`                        |Vertically align **all text** to the middle of the [`.draw()`](scribble()-Methods#drawx-y) coordinate<br>*Vertical alignment can only be set once in a string*                                                      |
-|`[fa_bottom]`                        |Vertically align **all text** to the bottom of the [`.draw()`](scribble()-Methods#drawx-y) coordinate<br>*Vertical alignment can only be set once in a string*                                                      |
-|`[pin_left]`                         |Horizontally align this line of text to the left of the entire textbox<br>*This will insert a line break if used in the middle of a line of text*                                                                   |
-|`[pin_center]` `[pin_centre]`        |Horizontally align this line of text centrally versus the entire textbox<br>*This will insert a line break if used in the middle of a line of text*                                                                 |
-|`[pin_right]`                        |Horizontally align this line of text to the right of the entire textbox<br>*This will insert a line break if used in the middle of a line of text*                                                                  |
+|`[fa_left]`                          |Horizontally align this line of text to the left of the [`.draw()`](scribble()-Methods#drawx-y) coordinate                                                                                                          |
+|`[fa_center]` `[fa_centre]`          |Horizontally align this line of text centrally at the [`.draw()`](scribble()-Methods#drawx-y) coordinate                                                                                                            |
+|`[fa_right]`                         |Horizontally align this line of text to the right of the [`.draw()`](scribble()-Methods#drawx-y) coordinate                                                                                                         |
+|`[fa_top]`                           |Vertically align **all text** to the top of the [`.draw()`](scribble()-Methods#drawx-y) coordinate                                                                                                                  |
+|`[fa_middle]`                        |Vertically align **all text** to the middle of the [`.draw()`](scribble()-Methods#drawx-y) coordinate                                                                                                               |
+|`[fa_bottom]`                        |Vertically align **all text** to the bottom of the [`.draw()`](scribble()-Methods#drawx-y) coordinate                                                                                                               |
+|`[pin_left]`                         |Horizontally align this line of text to the left of the entire textbox                                                                                                                                              |
+|`[pin_center]` `[pin_centre]`        |Horizontally align this line of text centrally versus the entire textbox                                                                                                                                            |
+|`[pin_right]`                        |Horizontally align this line of text to the right of the entire textbox                                                                                                                                             |
 |**Typewriter Control**               |*The following commands only affect the typewriter when text is fading **in***                                                                                                                                      |
 |`[<event name>,<arg0>,<arg1>...]`    |Trigger an event with the specified arguments (see [`scribble_typewriter_add_event()`](Functions-(Miscellaneous)#scribble_typewriter_add_eventname-function))                                                       |
 |`[delay,<milliseconds>]`             |Delay the typewriter by the given number of milliseconds. If no time value is given then the delay with defaults to [`SCRIBBLE_DEFAULT_DELAY_DURATION`](Functions-(Configuration)#__scribble_config_macros)         |
