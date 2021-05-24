@@ -10,6 +10,12 @@ Anything that GameMaker natively supports as a font resource, including spritefo
 
 &nbsp;
 
+### Does Scribble work with [GMLive](https://yellowafterlife.itch.io/gamemaker-live)?
+
+Scribble was confirmed to work with GMLive using version 7.1.2. It's highly likely that future and past versions work with [GMLive](https://yellowafterlife.itch.io/gamemaker-live) as well.
+
+&nbsp;
+
 ### How is Scribble licensed? Can I use it for commercial projects?
 
 [Scribble is released under the MIT license](https://github.com/JujuAdams/Scribble/blob/master/LICENSE). This means you can use it for whatever purpose you want, including commercial projects. It'd mean a lot to me if you'd drop my name in your credits (Juju Adams) and/or say thanks, but you're under no obligation to do so.
