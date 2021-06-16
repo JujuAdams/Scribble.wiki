@@ -77,8 +77,8 @@
     - Width/height getter
     - Is-wrapped getter
     - Line counter inc. per page
-- Animation
-    - ...
+- ~~Animation~~
+    - ~~All setters~~
 - Cache manager
     - Build inc. freeze
     - Flush
