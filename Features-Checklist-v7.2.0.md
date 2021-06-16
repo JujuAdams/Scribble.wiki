@@ -57,7 +57,7 @@
 ## `scribble()` Methods
 
 - Basics
-    - Starting format
+    - ~~Starting format~~
     - Starting alignment
     - Starting colour
     - Blend
