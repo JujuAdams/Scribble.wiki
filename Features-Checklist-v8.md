@@ -62,8 +62,8 @@
     - ~~Blend~~
     - Text reveal
 - Shape, Wrapping, and Positioning
-    - Origin-setting
-    - Transform (pre + post?)
+    - ~~Origin-setting~~
+    - ~~Transform~~ (pre + post?)
     - Wrapping inc. pagination and character wrap
     - Fit to box
     - Scale to box
