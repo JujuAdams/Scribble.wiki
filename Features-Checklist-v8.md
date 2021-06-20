@@ -72,8 +72,8 @@
 - Pages
     - Setting/getting
 - Getters
-    - Bounding box getter
-    - Width/height getter
+    - ~~Bounding box getter~~
+    - ~~Width/height getter~~
     - Is-wrapped getter
     - Line counter inc. per page
 - ~~Animation~~
