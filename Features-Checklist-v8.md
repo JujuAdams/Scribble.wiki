@@ -58,9 +58,8 @@
 
 - Basics
     - ~~Starting format~~
-    - Starting alignment
-    - Starting colour
-    - Blend
+    - ~~Starting alignment~~
+    - ~~Blend~~
     - Text reveal
 - Shape, Wrapping, and Positioning
     - Origin-setting
