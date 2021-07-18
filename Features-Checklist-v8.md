@@ -79,8 +79,8 @@
 - ~~Animation~~
     - ~~All setters~~
 - Cache manager
-    - Build inc. freeze
-    - Flush
+    - ~~Build inc. freeze~~
+    - ~~Flush~~
 - Miscellaneous
     - Events getter
     - Template execution
