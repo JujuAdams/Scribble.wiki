@@ -63,6 +63,8 @@ The `smoothness` argument offers some customisation for how text fades out. A hi
 |----|--------|-------|
 |None|        |       |
 
+Skips the current typist animation, be it typing in or typing out. If text is typing in then all events on the current page will be executed in order of appearance.
+
 &nbsp;
 
 ### `.get_position()`
