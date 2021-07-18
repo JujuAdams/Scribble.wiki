@@ -93,7 +93,6 @@
 
 ## `scribble_typist()`
 
-- Reset
 - In
 - Out inc. backwards
 - Skip
