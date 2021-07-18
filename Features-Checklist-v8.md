@@ -111,9 +111,9 @@
 - ~~Sprite fonts inc. custom mappings~~
 - MSDF fonts
     - ~~Basic rendering~~
-    - Border thickness and colour
-    - Drop shadow
-    - Feather size
+    - ~~Border thickness and colour~~
+    - ~~Drop shadow~~
+    - ~~Feather size~~
 - Font modification
     - ~~Style families~~
     - Font combination
