@@ -101,7 +101,7 @@
 - ~~State getter~~
 - ~~Pause/Unpause/Getter~~
 - ~~Sound playback inc. per character~~
-- Function execution per character
+- ~~Function execution per character~~
 
 &nbsp;
 
