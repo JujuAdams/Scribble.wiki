@@ -215,18 +215,6 @@ It's quite common in games with typewriter-style text animations to have a sound
 
 &nbsp;
 
-### `.associate(textElement)`
-
-**Returns**: The text element
-
-|Name         |Datatype                          |Purpose                                   |
-|-------------|----------------------------------|------------------------------------------|
-|`textElement`|[text element](scribble()-Methods)|Text element to associate with this typist|
-
-Typists are automatically associated with a text element when targetted using that text element's `.draw()` method. If you want to manually associate a typist with a text element you'll need to use the `.associate()` method. Remember, changing text element (or that text element's page) will reset the typist.
-
-&nbsp;
-
 ### `.get_text_element(textElement)`
 
 **Returns**: The text element associated with the typist, or `undefined` if no text element is associated
