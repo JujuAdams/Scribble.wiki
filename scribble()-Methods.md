@@ -88,7 +88,7 @@ Text element methods are broken down into several categories. There's a lot here
     - [`.build(freeze)`](scribble()-Methods#buildfreeze)
     - [`.flush()`](scribble()-Methods#flush)
 9. [**Miscellaneous**](scribble()-Methods#miscellaneous)
-    - [`.events_get(position)`](scribble()-Methods#events_getposition)
+    - [`.events_get(position, [page])`](scribble()-Methods#events_getposition-page)
     - [`.template(function, [executeOnlyOnChange])`](scribble()-Methods#templatefunction-executeonlyonchange)
     - [`.overwrite(string)` *regenerator*](scribble()-Methods#overwritestring-regenerator)
     - [`.fog(colour, alpha)`](scribble()-Methods#fogcolour-alpha)
