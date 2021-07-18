@@ -96,13 +96,12 @@
 - ~~In~~
 - ~~Out inc. backwards~~
 - ~~Skip~~
-- Position getter
+- ~~~osition getter~~
 - ~~Easing~~
 - ~~State getter~~
 - ~~Pause/Unpause/Getter~~
 - ~~Sound playback inc. per character~~
 - Function execution per character
-- Manual association inc. getter
 
 &nbsp;
 
