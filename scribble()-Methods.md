@@ -903,7 +903,7 @@ Forces Scribble to remove this text element from the internal cache, invalidatin
 
 &nbsp;
 
-### `.events_get(position, [page])` *regenerator*
+### `.events_get(position, [page])`
 
 **Returns**: An array containing structs that describe typewrite events for the given character
 
