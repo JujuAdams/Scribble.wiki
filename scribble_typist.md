@@ -213,6 +213,21 @@ It's quite common in games with typewriter-style text animations to have a sound
 
 `.function_per_char()` allows you to define a function that will be executed once per character as that character is revealed. The function is given two arguments: the text element that triggered the callback, and the position of the character that was just revealed.
 
+```
+///Create
+typist = scribble_typist();
+typist.in(0.1, 3);
+typist.function_per_char(function(_element, _position)
+{
+    if (!get_skip())
+    {
+        var _pitch = lerp(0.8, 1.2, 0.5 + 0.5*dsin(0.4*_position));
+        var _sound_instance = audio_play_sound(snd_blip, 1, false);
+        audio_sound_pitch(_sound_instance, _pitch);
+    }
+});
+```
+
 &nbsp;
 
 ### `.get_text_element(textElement)`
