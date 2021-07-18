@@ -93,13 +93,13 @@
 
 ## `scribble_typist()`
 
-- In
-- Out inc. backwards
-- Skip
+- ~~In~~
+- ~~Out inc. backwards~~
+- ~~Skip~~
 - Position getter
-- Easing
-- State getter
-- Pause/Unpause/Getter
+- ~~Easing~~
+- ~~State getter~~
+- ~~Pause/Unpause/Getter~~
 - ~~Sound playback inc. per character~~
 - Function execution per character
 - Manual association inc. getter
