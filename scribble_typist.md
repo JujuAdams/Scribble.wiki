@@ -26,18 +26,6 @@ Note that we called the `.in()` method. This is analogous to the old `.typewrite
 
 &nbsp;
 
-### `.reset()`
-
-**Returns**: The text element
-
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
-
-Resets the position of the typewriter animation for the current page.
-
-&nbsp;
-
 ### `.in(speed, smoothness)`
 
 **Returns**: The text element
