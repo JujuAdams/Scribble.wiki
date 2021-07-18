@@ -86,7 +86,7 @@
     - ~~Events getter~~
     - ~~Template execution~~
     - String overwrite
-    - Fog
+    - ~~Fog~~
     - Ignore command tags
 
 &nbsp;
