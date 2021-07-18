@@ -96,7 +96,7 @@
 - ~~In~~
 - ~~Out inc. backwards~~
 - ~~Skip~~
-- ~~~osition getter~~
+- ~~Position getter~~
 - ~~Easing~~
 - ~~State getter~~
 - ~~Pause/Unpause/Getter~~
