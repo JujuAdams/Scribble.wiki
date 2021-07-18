@@ -24,8 +24,6 @@ Note that we called the `.in()` method. This is analogous to the old `.typewrite
 
 ## Methods
 
-&nbsp;
-
 ### `.in(speed, smoothness)`
 
 **Returns**: The text element
