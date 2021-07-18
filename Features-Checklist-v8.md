@@ -18,6 +18,7 @@
 - Text-for-current-page getter
 - Drop shadow baking shader
 - Add `fa_justify` to documentation
+- Default `.template()` to execute only on change
 
 &nbsp;
 
@@ -82,8 +83,8 @@
     - ~~Build inc. freeze~~
     - ~~Flush~~
 - Miscellaneous
-    - Events getter
-    - Template execution
+    - ~~Events getter~~
+    - ~~Template execution~~
     - String overwrite
     - Fog
     - Ignore command tags
