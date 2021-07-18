@@ -88,7 +88,7 @@ Text element methods are broken down into several categories. There's a lot here
     - [`.build(freeze)`](scribble()-Methods#buildfreeze)
     - [`.flush()`](scribble()-Methods#flush)
 9. [**Miscellaneous**](scribble()-Methods#miscellaneous)
-	- [`.events_get(position)`](scribble()-Methods#events_getposition)
+    - [`.events_get(position)`](scribble()-Methods#events_getposition)
     - [`.template(function, [executeOnlyOnChange])`](scribble()-Methods#templatefunction-executeonlyonchange)
     - [`.overwrite(string)` *regenerator*](scribble()-Methods#overwritestring-regenerator)
     - [`.fog(colour, alpha)`](scribble()-Methods#fogcolour-alpha)
@@ -900,6 +900,26 @@ Forces Scribble to remove this text element from the internal cache, invalidatin
 ## Miscellaneous
 
 [Previous section](scribble()-Methods#cache-management)
+
+&nbsp;
+
+### `.events_get(position, [page])` *regenerator*
+
+**Returns**: An array containing structs that describe typewrite events for the given character
+
+|Name      |Datatype|Purpose                                                                    |
+|----------|--------|---------------------------------------------------------------------------|
+|`position`|integer |Character to get events for. See below for more details                    |
+|`[page]`  |integer |The page to get events for. If not specified, the current page will be used|
+
+To match GameMaker's native string behaviour for functions such as `string_copy()`, character positions are 1-indexed such that the character at position 1 in the string `"abc"` is `a`. Events are indexed such that an event placed immediately before a character has an index one less than the character. Events placed immediately after a character have an index equal to the character e.g. `"[event index 0]X[event index 1]"`.
+
+The returned array contains structs that themselves contain the following member variables:
+|Member Variable|Datatype        |Purpose                                                                                                  |
+|---------------|----------------|---------------------------------------------------------------------------------------------------------|
+|`.position`    |integer         |The character position for this event. This should (!) be the same as the index provided to get the event|
+|`.name`        |string          |Name of the event e.g. `[ping, Hello!]` will set `.name` to `"ping"`                                     |
+|`.data`        |array of strings|Contains the arguments provided for the event. Arguments will always be returned as strings e.g. `[move to, 20, -5]` will set `.data` to `["20", "-5"]`|
 
 &nbsp;
 
