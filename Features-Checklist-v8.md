@@ -120,7 +120,6 @@
     - Font scale
     - Glyph property setting/getting
     - Outline baking
-    - Border baking
 
 &nbsp;
 
