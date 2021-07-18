@@ -85,7 +85,7 @@
 - Miscellaneous
     - ~~Events getter~~
     - ~~Template execution~~
-    - String overwrite
+    - ~~String overwrite~~
     - ~~Fog~~
     - Ignore command tags
 
