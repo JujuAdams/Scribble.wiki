@@ -69,7 +69,7 @@ Skips the current typist animation, be it typing in or typing out. If text is ty
 
 ### `.get_position()`
 
-**Returns**: Real, the position of the typewriter "head", corresponding to the most recent revealed glyph
+**Returns**: Real, the position of the typist's "head", corresponding to the index of the most recently revealed glyph
 
 |Name|Datatype|Purpose|
 |----|--------|-------|
