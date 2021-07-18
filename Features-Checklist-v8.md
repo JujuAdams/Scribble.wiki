@@ -87,7 +87,7 @@
     - ~~Template execution~~
     - ~~String overwrite~~
     - ~~Fog~~
-    - Ignore command tags
+    - ~~Ignore command tags~~
 
 &nbsp;
 
@@ -128,7 +128,7 @@
 
 ## Miscellaneous
 
-- Garbage collector inc. "flush everything"
+- ~~Garbage collector inc. "flush everything"~~
 - Character delay
 - Dual character delay
 - Custom colour definitions
