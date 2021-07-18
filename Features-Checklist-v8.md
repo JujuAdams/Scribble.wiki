@@ -18,6 +18,7 @@
 - Text-for-current-page getter
 - Drop shadow baking shader
 - Add `fa_justify` to documentation
+- Remove frozen vertex buffers
 
 &nbsp;
 
