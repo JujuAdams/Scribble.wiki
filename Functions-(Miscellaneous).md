@@ -52,11 +52,12 @@ element.draw(x, y);
 The object will draw the text `Here's some rumble!`, slowly revealling the text character by character. When the `e` of the word `some` is displayed, Scribble will automatically call the script `callbackRumble()`.
 
 ```
-/// @description callbackRumble(element, parameterArray)
+/// @description callbackRumble(element, parameterArray, characterIndex)
 /// @param element
 /// @param parameterArray
+/// @param characterIndex
 
-function callbackRumble(_element, _parameter_array)
+function callbackRumble(_element, _parameter_array, _character_index)
 {
     var _amount = real(_parameter_array[0]);
     gamepad_set_vibration(global.current_gamepad, _amount, _amount);
