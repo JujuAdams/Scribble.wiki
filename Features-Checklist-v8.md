@@ -118,7 +118,7 @@
     - ~~Style families~~
     - ~~Font combination~~
     - ~~Font scale~~
-    - Glyph property setting/getting
+    - ~~Glyph property setting/getting~~
     - ~~Outline baking~~
 
 &nbsp;
