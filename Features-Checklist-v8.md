@@ -81,10 +81,10 @@
     - [ ] Line counter inc. per page
 - [x] Animation
     - [x] All setters
-- [ ] Cache manager
+- [x] Cache manager
     - [x] Build inc. freeze
     - [x] Flush
-- [ ] Miscellaneous
+- [x] Miscellaneous
     - [x] Events getter
     - [x] Template execution
     - [x] String overwrite
