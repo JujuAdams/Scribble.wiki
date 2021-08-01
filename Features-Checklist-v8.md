@@ -19,6 +19,7 @@
 - ~~Drop shadow baking shader~~
 - Add `fa_justify` to documentation
 - Default `.template()` to execute only on change
+- Dual character delay
 
 &nbsp;
 
@@ -127,7 +128,6 @@
 
 - ~~Garbage collector inc. "flush everything"~~
 - Character delay
-- Dual character delay
 - Custom colour definitions
 - Default template definition
 
