@@ -16,7 +16,7 @@
 - Word index tracking
 - Typewriter bounding box getter
 - Text-for-current-page getter
-- Drop shadow baking shader
+- ~~Drop shadow baking shader~~
 - Add `fa_justify` to documentation
 - Default `.template()` to execute only on change
 
@@ -119,7 +119,7 @@
     - Font combination
     - Font scale
     - Glyph property setting/getting
-    - Outline baking
+    - ~~Outline baking~~
 
 &nbsp;
 
