@@ -116,8 +116,8 @@
     - ~~Feather size~~
 - Font modification
     - ~~Style families~~
-    - Font combination
-    - Font scale
+    - ~~Font combination~~
+    - ~~Font scale~~
     - Glyph property setting/getting
     - ~~Outline baking~~
 
