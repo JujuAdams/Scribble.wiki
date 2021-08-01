@@ -29,7 +29,7 @@
 - [x] Reset formatting
 - [x] Manual page break
 - [x] Font setting/resetting
-- [ ] Non-breaking space tag
+- [x] Non-breaking space tag
 - [x] Named colours
 - [x] Hexcode colours
 - [x] Decimal colours
