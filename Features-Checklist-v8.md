@@ -63,6 +63,8 @@
     - [x] Starting format
     - [x] Starting alignment
     - [x] Blend
+    - [x] Sprite insertion
+    - [x] Sprite animation
     - [ ] Text reveal
 - [ ] Shape, Wrapping, and Positioning
     - [x] Origin-setting
@@ -142,7 +144,7 @@
 - [ ] Spritefont left alignment
 - [x] Missing character stand-in
 - [x] BGR/RGB toggle
-- [ ] Default sprite animation speed
+- [x] Default sprite animation speed
 - [x] Default delay duration
 - [x] Included Files subdirectory
 - [ ] Box alignment per page/per element
