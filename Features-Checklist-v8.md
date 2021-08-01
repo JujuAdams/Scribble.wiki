@@ -20,6 +20,7 @@
 - Add `fa_justify` to documentation
 - Default `.template()` to execute only on change
 - Dual character delay
+- Bezier curve debug draw
 
 &nbsp;
 
@@ -128,21 +129,21 @@
 
 - ~~Garbage collector inc. "flush everything"~~
 - Character delay
-- Default template definition
+- ~~Default template definition~~
 
 &nbsp;
 
 ## Configuration
 
-- Hash to newline conversion
-- Escaped newline conversion
-- Sprite colorization toggle
-- Sprite origin inclusion/exclusion
+- ~~Hash to newline conversion~~
+- ~~Escaped newline conversion~~
+- ~~Sprite colorization toggle~~
+- ~~Sprite origin inclusion/exclusion~~
 - Spritefont left alignment
-- Missing character stand-in
-- BGR/RGB toggle
+- ~~Missing character stand-in~~
+- ~~BGR/RGB toggle~~
 - Default sprite animation speed
-- Default delay duration
+- ~~Default delay duration~~
 - Included Files subdirectory
 - Box alignment per page/per element
 - Fix for time wrapping on low accuracy GPUs
@@ -150,7 +151,7 @@
 - Slant amount
 - Default unique ID
 - Verbose option
-- Bezier curve accuracy
+- ~~Bezier curve accuracy~~
 - Newline left space trim
 - Fit-to-box iterations
 - Command tag open/close/argument symbols
