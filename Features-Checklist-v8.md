@@ -144,14 +144,14 @@
 - ~~BGR/RGB toggle~~
 - Default sprite animation speed
 - ~~Default delay duration~~
-- Included Files subdirectory
+- ~~Included Files subdirectory~~
 - Box alignment per page/per element
-- Fix for time wrapping on low accuracy GPUs
-- Tick size control
-- Slant amount
-- Default unique ID
-- Verbose option
+- ~~Fix for time wrapping on low accuracy GPUs~~
+- ~~Tick size control~~
+- ~~Slant amount~~
+- ~~Default unique ID~~
+- ~~Verbose option~~
 - ~~Bezier curve accuracy~~
-- Newline left space trim
+- ~~Newline left space trim~~
 - Fit-to-box iterations
-- Command tag open/close/argument symbols
+- ~~Command tag open/close/argument symbols~~
