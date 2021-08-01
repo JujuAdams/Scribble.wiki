@@ -128,7 +128,6 @@
 
 - ~~Garbage collector inc. "flush everything"~~
 - Character delay
-- Custom colour definitions
 - Default template definition
 
 &nbsp;
