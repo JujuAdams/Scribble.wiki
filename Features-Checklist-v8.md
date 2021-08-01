@@ -114,7 +114,7 @@
     - ~~Border thickness and colour~~
     - ~~Drop shadow~~
     - ~~Feather size~~
-- Font modification
+- ~~Font modification~~
     - ~~Style families~~
     - ~~Font combination~~
     - ~~Font scale~~
