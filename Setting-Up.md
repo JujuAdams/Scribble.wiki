@@ -59,6 +59,7 @@ Spritefonts work similarly to standard fonts and they are interchangeable when d
 6) The sprite's collision mask type must be set to **Precise Per Frame (Slow)**
 7) "Separate Texture Page" must be set to **off** for the sprite
 8) The sprite must have at least a 1 pixel transparent border around the edge
+9) Origin of the sprite should be set to top-left (unless you want to bulk offset your spritefont glyphs)
 
 Here is an example of the code required to initialise a spritefont in Scribble:
 
