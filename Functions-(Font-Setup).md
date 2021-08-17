@@ -57,6 +57,7 @@ Sprites used for spritefonts have specific requirements that must be met for Scr
 2) Colllision mask type set to **Precise Per Frame (Slow)**
 3) "Separate Texture Page" set to **off**
 4) The sprite must have at least a 1 pixel transparent border around the edge
+5) Origin of the sprite should be set to top-left (unless you want to bulk offset your spritefont glyphs)
 
 If your characters are drawn partially garbled, try placing the spritefont in its own texture group.
 
