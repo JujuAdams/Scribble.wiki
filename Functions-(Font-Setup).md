@@ -11,8 +11,10 @@
 Scribble requires that you explicitly initialise fonts for use with Scribble. This is a three-step process:
 
 1. Add a normal GameMaker font resource through the IDE
-2. Click the `Regenerate` button in font dialogue inside the GameMaker IDE, then add the font's .yy file as an Included File (found in the font's folder in the project directory)
-3. Call `scribble_add_font()` targeting the font
+2. Click the Regenerate button in font dialogue inside the GameMaker IDE
+3. Open the fonts folder (can be done by right clicking on the font and pressing "Open in Explorer")
+4. Add the font's .yy file as an Included File (via datafiles in the project directory, or by the "Included Files" menu)
+5. Call `scribble_add_font()` targeting the font
 
 Scribble needs to access information that GameMaker generates. All this information is contained in a single .yy file in the font's folder on disk inside the project directory. This file can sometimes be frustrating to locate, but fortunately there's a shortcut we can take. In the IDE, Navigate to the font resource you wish to add and right click on it. From the drop-down menu, select "Show In Explorer". A window will open showing various files for the font resource. You can drag-and-drop the .yy file into the GameMaker IDE to add it as an Included File.
 
