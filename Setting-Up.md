@@ -10,10 +10,11 @@ Once added to your project, Scribble will automatically initialise its core func
 
 In addition to this, Scribble requires that you explicitly add fonts for use with Scribble. This is a four step process:
 
-1) Add a normal GameMaker font resource through the IDE
-2) Click the `Regenerate` button in font dialogue inside the GameMaker IDE
-3) Add the font's .yy file as an Included File (found in the font's folder in the project directory)
-4) Add some code that instructs Scribble to use the font
+1. Add a normal GameMaker font resource through the IDE
+2. Click the Regenerate button in font dialogue inside the GameMaker IDE
+3. Open the fonts folder (can be done by right clicking on the font and pressing "Open in Explorer")
+4. Add the font's .yy file as an Included File (via datafiles in the project directory, or by the "Included Files" menu)
+5. Add some code that instructs Scribble to use the font
 
 &nbsp;
 
