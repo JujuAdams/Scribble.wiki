@@ -72,7 +72,7 @@
     - [ ] Wrapping inc. pagination and character wrap
     - [ ] Fit to box
     - [ ] Scale to box
-    - [ ] Line height setter
+    - [x] Line height setter
     - [ ] Bezier curve
 - [ ] Pages
     - [ ] Setting/getting
