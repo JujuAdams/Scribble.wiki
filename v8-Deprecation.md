@@ -1,6 +1,0 @@
-- `[]` deprecated in favour of `[/]`
-- Default `SCRIBBLE_BOX_ALIGN_TO_PAGE` to `true`
-- Remove `.typewriter*()` functions
-- Add `scribble_unique()`
-- Add alternate stripped-back fast parser, perhaps for `scribble_volatile()`
-- Rename `typist.get_state()` to `typist.get_phase()`
